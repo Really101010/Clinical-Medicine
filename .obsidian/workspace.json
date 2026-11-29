@@ -108,7 +108,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -351,10 +351,10 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "dec07c1d821cf672",
+  "active": "116ca7bebf60f757",
   "lastOpenFiles": [
-    "水痘.md",
     "带状疱疹.md",
+    "水痘.md",
     "水痘-带状疱疹病毒.md",
     "麻疹.md",
     "皮疹.md",
