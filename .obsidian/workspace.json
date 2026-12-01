@@ -64,37 +64,9 @@
               "icon": "lucide-file",
               "title": "传单"
             }
-          },
-          {
-            "id": "d7b3fbfe89e3eb79",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "科研绘图.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "科研绘图"
-            }
-          },
-          {
-            "id": "28830cdd692950ef",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "腹腔防粘连材料.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "腹腔防粘连材料"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -337,8 +309,10 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "28830cdd692950ef",
+  "active": "08c0b582eddea9f8",
   "lastOpenFiles": [
+    "科研绘图.md",
+    "腹腔防粘连材料.md",
     "attachments/腹腔防粘连材料xmind/91d8c21c5ffd3bbd7309fa39d3151a80300311ee6515554e8102326755c09e05.png",
     "attachments/腹腔防粘连材料xmind/235b34d8cc441f3cd2c6d43682b3e257257c5783183631abe72b2fdcf9a72100.png",
     "attachments/腹腔防粘连材料xmind/6d4c2140e4894a85631ce70ba7d7a8b406ff901495664373cec749a247096160.png",
@@ -349,9 +323,7 @@
     "attachments/腹腔防粘连材料xmind/b07bebc1e37d57806e6bc2c99dc70562b58510744230c05591606e75755e327d.png",
     "attachments/腹腔防粘连材料xmind/9e0ac1a24ac475ba47ff740869cab47eca14a8b8bffdc77543b50ddd2f089f58.png",
     "attachments/腹腔防粘连材料xmind/c2efb1b2703e88ba6c21278a9dfd24437d30f651f337c12e56621600889f8204.png",
-    "attachments/腹腔防粘连材料xmind/3aed892f334fdb3f79388476d3dcb36d0e322173d94d2a9987ddf19506628f69.png",
     "attachments/腹腔防粘连材料xmind",
-    "科研绘图.md",
     "传单.md",
     "热型及临床意义.md",
     "发热.md",
