@@ -66,49 +66,35 @@
             }
           },
           {
-            "id": "093ea2bb61c8b164",
+            "id": "d82e0ce1fbec2ef7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "循环系统影像.md",
+                "file": "结直肠癌.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "循环系统影像"
+              "title": "结直肠癌"
             }
           },
           {
-            "id": "ae88e0bcf60d657e",
+            "id": "024061f3650c400c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "瓣膜病.md",
+                "file": "胆石症.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "瓣膜病"
-            }
-          },
-          {
-            "id": "69a9459d64800ede",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "胃溃疡.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "胃溃疡"
+              "title": "胆石症"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -188,7 +174,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "胃食管反流病.md",
+                "file": "胆石症.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -207,9 +193,9 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "乙肝.md",
+                "file": "胆石症.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-going-out",
               "title": "Outgoing links"
@@ -250,7 +236,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "胃溃疡.md",
+                "file": "胆石症.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -350,32 +336,35 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "69a9459d64800ede",
+  "active": "024061f3650c400c",
   "lastOpenFiles": [
-    "消化道溃疡.md",
-    "细菌性痢疾.md",
-    "肝硬化.md",
-    "霍乱.md",
-    "结膜炎.md",
-    "出血性结肠炎.md",
-    "结核性腹膜炎.md",
-    "溃疡性结肠炎.md",
-    "科研绘图.md",
-    "瓣膜病.md",
+    "膈下脓肿.md",
     "胆石症.md",
-    "法洛四联症.md",
-    "谵妄.md",
-    "循环系统影像.md",
-    "呼吸系统影像.md",
-    "硅肺.md",
+    "纵隔肿瘤.md",
+    "结直肠癌.md",
     "传单.md",
-    "流行性出血热.md",
-    "胃食管反流病.md",
-    "diary/NOTES/2026-07-21 Tue.md",
-    "diary/NOTES/2026-08-22 Sat.md",
-    "神经安定药.md",
-    "无限流灵感.md",
-    "腹腔防粘连材料.md",
+    "循环系统影像.md",
+    "消化道溃疡.md",
+    "胰腺炎.md",
+    "便常规.md",
+    "急性腹膜炎.md",
+    "腹外疝.md",
+    "中毒性巨结肠.md",
+    "瓣膜病.md",
+    "溃疡性结肠炎.md",
+    "肠套叠.md",
+    "胃溃疡.md",
+    "慢性萎缩性胃炎.md",
+    "直肠肛管周围脓肿.md",
+    "溶血性链球菌.md",
+    "肠梗阻.md",
+    "伤寒.md",
+    "副溶血弧菌.md",
+    "伤寒杆菌.md",
+    "金黄色葡萄球菌.md",
+    "肉毒梭菌.md",
+    "attachments/Pasted image 20261202201616.png",
+    "细菌性痢疾.md",
     "attachments/腹腔防粘连材料xmind/91d8c21c5ffd3bbd7309fa39d3151a80300311ee6515554e8102326755c09e05.png",
     "attachments/腹腔防粘连材料xmind/235b34d8cc441f3cd2c6d43682b3e257257c5783183631abe72b2fdcf9a72100.png",
     "attachments/腹腔防粘连材料xmind/6d4c2140e4894a85631ce70ba7d7a8b406ff901495664373cec749a247096160.png",
@@ -385,10 +374,7 @@
     "attachments/腹腔防粘连材料xmind/390f187a2712f8528fb4bce339d4f64c1e20178a052877435a7c48f3253c25e8.png",
     "attachments/腹腔防粘连材料xmind/b07bebc1e37d57806e6bc2c99dc70562b58510744230c05591606e75755e327d.png",
     "attachments/腹腔防粘连材料xmind/9e0ac1a24ac475ba47ff740869cab47eca14a8b8bffdc77543b50ddd2f089f58.png",
-    "attachments/腹腔防粘连材料xmind/c2efb1b2703e88ba6c21278a9dfd24437d30f651f337c12e56621600889f8204.png",
     "attachments/腹腔防粘连材料xmind",
-    "热型及临床意义.md",
-    "发热.md",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf",
     "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf.crdownload",
