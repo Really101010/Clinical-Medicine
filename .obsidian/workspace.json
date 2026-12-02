@@ -85,12 +85,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "急性阑尾炎.md",
+                "file": "胃癌.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "急性阑尾炎"
+              "title": "胃癌"
             }
           }
         ],
@@ -174,7 +174,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "急性阑尾炎.md",
+                "file": "胃癌.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -193,7 +193,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "急性阑尾炎.md",
+                "file": "胃癌.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -236,7 +236,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "急性阑尾炎.md",
+                "file": "胃癌.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -339,6 +339,8 @@
   "active": "c5bed41c47702c39",
   "lastOpenFiles": [
     "消化腺分泌.md",
+    "胃炎.md",
+    "急性阑尾炎.md",
     "阑尾炎.md",
     "胆石症.md",
     "膈下脓肿.md",
@@ -362,8 +364,6 @@
     "肠梗阻.md",
     "伤寒.md",
     "副溶血弧菌.md",
-    "伤寒杆菌.md",
-    "金黄色葡萄球菌.md",
     "attachments/Pasted image 20261202201616.png",
     "attachments/腹腔防粘连材料xmind/91d8c21c5ffd3bbd7309fa39d3151a80300311ee6515554e8102326755c09e05.png",
     "attachments/腹腔防粘连材料xmind/235b34d8cc441f3cd2c6d43682b3e257257c5783183631abe72b2fdcf9a72100.png",
