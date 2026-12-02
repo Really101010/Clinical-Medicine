@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580">
+  <rect width="880" height="580" fill="#FDFCF8"/>
+  <text x="440" y="42" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="bold" fill="#2F2A22">肛裂好发部位：肛管后正中线</text>
+  <text x="440" y="68" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#7A6E58">体位不同，钟点读数相反，指向的是同一处解剖位置</text>
+
+  <circle cx="225" cy="320" r="125" fill="#F7F3E9" stroke="#9C8A63" stroke-width="2"/>
+  <circle cx="225" cy="195" r="3.5" fill="#9C8A63"/>
+  <circle cx="350" cy="320" r="3.5" fill="#9C8A63"/>
+  <circle cx="225" cy="445" r="3.5" fill="#9C8A63"/>
+  <circle cx="100" cy="320" r="3.5" fill="#9C8A63"/>
+  <text x="225" y="316" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold" fill="#4A3F2A">截石位</text>
+  <text x="225" y="338" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#6B5E45">仰卧屈腿，面对会阴观察</text>
+  <text x="225" y="181" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#5B5140">12 点</text>
+  <text x="225" y="161" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#8A7A55">前（会阴 · 耻骨侧）</text>
+  <text x="225" y="472" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#5B5140">6 点</text>
+  <text x="225" y="492" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#8A7A55">后（尾骨侧）</text>
+  <text x="366" y="325" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#5B5140">3 点</text>
+  <text x="84" y="325" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#5B5140">9 点</text>
+  <ellipse cx="225" cy="222" rx="9" ry="4" fill="#B9AE97"/>
+  <ellipse cx="225" cy="418" rx="13" ry="6" fill="#C0392B"/>
+  <text x="225" y="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="bold" fill="#C0392B">后正中线</text>
+
+  <circle cx="655" cy="320" r="125" fill="#F7F3E9" stroke="#9C8A63" stroke-width="2"/>
+  <circle cx="655" cy="195" r="3.5" fill="#9C8A63"/>
+  <circle cx="780" cy="320" r="3.5" fill="#9C8A63"/>
+  <circle cx="655" cy="445" r="3.5" fill="#9C8A63"/>
+  <circle cx="530" cy="320" r="3.5" fill="#9C8A63"/>
+  <text x="655" y="316" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold" fill="#4A3F2A">胸膝位</text>
+  <text x="655" y="338" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#6B5E45">跪卧胸贴床，从后方观察</text>
+  <text x="655" y="181" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#5B5140">12 点</text>
+  <text x="655" y="161" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#8A7A55">后（尾骨侧）</text>
+  <text x="655" y="472" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#5B5140">6 点</text>
+  <text x="655" y="492" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#8A7A55">前（会阴侧）</text>
+  <text x="796" y="325" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#5B5140">3 点</text>
+  <text x="514" y="325" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#5B5140">9 点</text>
+  <ellipse cx="655" cy="418" rx="9" ry="4" fill="#B9AE97"/>
+  <ellipse cx="655" cy="222" rx="13" ry="6" fill="#C0392B"/>
+  <text x="655" y="253" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="bold" fill="#C0392B">后正中线</text>
+
+  <text x="440" y="296" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="bold" fill="#705A16">同一解剖位置</text>
+  <text x="440" y="320" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="bold" fill="#705A16">肛管后正中线</text>
+  <text x="440" y="344" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#8A7A55">胸膝位 12 点</text>
+  <text x="440" y="362" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#8A7A55">= 截石位 6 点</text>
+
+  <ellipse cx="85" cy="536" rx="12" ry="5.5" fill="#C0392B"/>
+  <text x="105" y="541" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#C0392B">肛裂好发：后正中线（最常见）</text>
+  <ellipse cx="330" cy="536" rx="8" ry="3.5" fill="#B9AE97"/>
+  <text x="348" y="541" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#6B5E45">次之：前正中线（女性多见）</text>
+  <text x="590" y="541" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#6B5E45">侧方 3 点、9 点极少见</text>
+</svg>

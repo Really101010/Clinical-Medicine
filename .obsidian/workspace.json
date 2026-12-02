@@ -85,12 +85,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "胆管炎.md",
+                "file": "肛裂.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "胆管炎"
+              "title": "肛裂"
             }
           }
         ],
@@ -174,7 +174,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "胆管炎.md",
+                "file": "肛裂.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -193,7 +193,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "胆管炎.md",
+                "file": "肛裂.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -236,7 +236,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "胆管炎.md",
+                "file": "肛裂.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -338,6 +338,9 @@
   },
   "active": "c5bed41c47702c39",
   "lastOpenFiles": [
+    "胆管炎.md",
+    "肛裂.md",
+    "attachments/fissure_position.svg",
     "胃肠激素.md",
     "腹外疝.md",
     "胰腺炎.md",
@@ -362,8 +365,6 @@
     "溃疡性结肠炎.md",
     "肠套叠.md",
     "胃溃疡.md",
-    "慢性萎缩性胃炎.md",
-    "直肠肛管周围脓肿.md",
     "attachments/Pasted image 20261202201616.png",
     "attachments/腹腔防粘连材料xmind/91d8c21c5ffd3bbd7309fa39d3151a80300311ee6515554e8102326755c09e05.png",
     "attachments/腹腔防粘连材料xmind/235b34d8cc441f3cd2c6d43682b3e257257c5783183631abe72b2fdcf9a72100.png",
@@ -373,7 +374,6 @@
     "attachments/腹腔防粘连材料xmind/e608705e769dcaeb976465762d8a4812c718834c118c4fa3f33eba264ef37637.png",
     "attachments/腹腔防粘连材料xmind/390f187a2712f8528fb4bce339d4f64c1e20178a052877435a7c48f3253c25e8.png",
     "attachments/腹腔防粘连材料xmind/b07bebc1e37d57806e6bc2c99dc70562b58510744230c05591606e75755e327d.png",
-    "attachments/腹腔防粘连材料xmind/9e0ac1a24ac475ba47ff740869cab47eca14a8b8bffdc77543b50ddd2f089f58.png",
     "attachments/腹腔防粘连材料xmind",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf",
