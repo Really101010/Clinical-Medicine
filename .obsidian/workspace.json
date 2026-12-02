@@ -85,12 +85,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "腹外疝.md",
+                "file": "胆管炎.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "腹外疝"
+              "title": "胆管炎"
             }
           }
         ],
@@ -174,7 +174,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "腹外疝.md",
+                "file": "胆管炎.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -193,7 +193,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "腹外疝.md",
+                "file": "胆管炎.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -236,7 +236,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "腹外疝.md",
+                "file": "胆管炎.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -338,6 +338,8 @@
   },
   "active": "c5bed41c47702c39",
   "lastOpenFiles": [
+    "胃肠激素.md",
+    "腹外疝.md",
     "胰腺炎.md",
     "肝性脑病.md",
     "镇静催眠.md",
@@ -355,7 +357,6 @@
     "消化道溃疡.md",
     "便常规.md",
     "急性腹膜炎.md",
-    "腹外疝.md",
     "中毒性巨结肠.md",
     "瓣膜病.md",
     "溃疡性结肠炎.md",
@@ -363,7 +364,6 @@
     "胃溃疡.md",
     "慢性萎缩性胃炎.md",
     "直肠肛管周围脓肿.md",
-    "溶血性链球菌.md",
     "attachments/Pasted image 20261202201616.png",
     "attachments/腹腔防粘连材料xmind/91d8c21c5ffd3bbd7309fa39d3151a80300311ee6515554e8102326755c09e05.png",
     "attachments/腹腔防粘连材料xmind/235b34d8cc441f3cd2c6d43682b3e257257c5783183631abe72b2fdcf9a72100.png",
