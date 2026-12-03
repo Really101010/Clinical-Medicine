@@ -82,7 +82,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -224,7 +224,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "氧化应激细胞模型.md",
+                "file": "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -324,10 +324,12 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "52202419d5962291",
+  "active": "333ed62478e5cee7",
   "lastOpenFiles": [
-    "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
     "氧化应激细胞模型.md",
+    "attachments/a5ff8e881d605215fc1697b2b5d60805_MD5.jpg",
+    "attachments/Pasted image 20261203194015.png",
+    "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
     "传单.md",
     "attachments/Pasted image 20261203190740.png",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf.crdownload",
@@ -361,8 +363,6 @@
     "attachments/腹腔防粘连材料xmind/6d4c2140e4894a85631ce70ba7d7a8b406ff901495664373cec749a247096160.png",
     "attachments/腹腔防粘连材料xmind/8eb3564d4123be198ce2da9a4c1d30a6d5abedbac8d18ef6159426b069da3c3a.png",
     "attachments/腹腔防粘连材料xmind/bc29c68d5d4d8023d823637b8b6a94548fdd9395c4d624abad7251d1e148f45b.png",
-    "attachments/腹腔防粘连材料xmind/e608705e769dcaeb976465762d8a4812c718834c118c4fa3f33eba264ef37637.png",
-    "attachments/腹腔防粘连材料xmind/390f187a2712f8528fb4bce339d4f64c1e20178a052877435a7c48f3253c25e8.png",
     "attachments/腹腔防粘连材料xmind",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf",
