@@ -52,6 +52,22 @@
             }
           },
           {
+            "id": "333ed62478e5cee7",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
+                "page": 6,
+                "left": -155,
+                "top": 844,
+                "zoom": 0.9
+              },
+              "icon": "lucide-file-text",
+              "title": "过氧化氢诱导RAW氧化应激"
+            }
+          },
+          {
             "id": "08c0b582eddea9f8",
             "type": "leaf",
             "state": {
@@ -310,9 +326,12 @@
   },
   "active": "52202419d5962291",
   "lastOpenFiles": [
-    "热型及临床意义.md",
+    "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
     "氧化应激细胞模型.md",
     "传单.md",
+    "attachments/Pasted image 20261203190740.png",
+    "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf.crdownload",
+    "热型及临床意义.md",
     "急性阑尾炎.md",
     "黄疸.md",
     "腹水.md",
@@ -336,7 +355,6 @@
     "阑尾炎.md",
     "胆石症.md",
     "膈下脓肿.md",
-    "纵隔肿瘤.md",
     "attachments/Pasted image 20261202201616.png",
     "attachments/腹腔防粘连材料xmind/91d8c21c5ffd3bbd7309fa39d3151a80300311ee6515554e8102326755c09e05.png",
     "attachments/腹腔防粘连材料xmind/235b34d8cc441f3cd2c6d43682b3e257257c5783183631abe72b2fdcf9a72100.png",
@@ -345,7 +363,6 @@
     "attachments/腹腔防粘连材料xmind/bc29c68d5d4d8023d823637b8b6a94548fdd9395c4d624abad7251d1e148f45b.png",
     "attachments/腹腔防粘连材料xmind/e608705e769dcaeb976465762d8a4812c718834c118c4fa3f33eba264ef37637.png",
     "attachments/腹腔防粘连材料xmind/390f187a2712f8528fb4bce339d4f64c1e20178a052877435a7c48f3253c25e8.png",
-    "attachments/腹腔防粘连材料xmind/b07bebc1e37d57806e6bc2c99dc70562b58510744230c05591606e75755e327d.png",
     "attachments/腹腔防粘连材料xmind",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf",
@@ -354,8 +371,6 @@
     "attachments/ffa9d894608892d9a9c7ba7e9e1a5236_MD5.apng",
     "attachments/d22eeb711a5400fc1ea4312929bda19a_MD5.apng",
     "attachments/喉返神经修复/Placental-Derived Connective Tissue Matrix Mediates Murine RLN regeneration.pdf",
-    "attachments/喉返神经修复/Evaluation of PRP injection after RLN injury in rats.pdf",
-    "attachments/喉返神经修复/The Laryngoscope - 2026 - Bhatt - Novel Injectable Supports Long‐Term Recurrent Laryngeal Nerve and Partial Peripheral.pdf",
     "Untitled.canvas",
     "未命名.canvas"
   ]
