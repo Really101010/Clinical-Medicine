@@ -71,12 +71,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "热型及临床意义.md",
+                "file": "副伤寒.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "热型及临床意义"
+              "title": "副伤寒"
             }
           }
         ],
@@ -222,7 +222,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "热型及临床意义.md",
+                "file": "副伤寒.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -324,8 +324,8 @@
   },
   "active": "89db53990caa8b25",
   "lastOpenFiles": [
-    "流感.md",
     "热型及临床意义.md",
+    "流感.md",
     "副伤寒.md",
     "attachments/ed96a74129813aaa556e181d5d124e85_MD5.jpg",
     "腹外疝.md",
