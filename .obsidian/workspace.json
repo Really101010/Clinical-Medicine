@@ -66,20 +66,6 @@
             }
           },
           {
-            "id": "b51ba18aec12e697",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "肝海绵状血管瘤.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "肝海绵状血管瘤"
-            }
-          },
-          {
             "id": "08c0b582eddea9f8",
             "type": "leaf",
             "state": {
@@ -128,7 +114,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "forrest",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -236,7 +222,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "肝海绵状血管瘤.md",
+                "file": "传单.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -336,11 +322,13 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "b51ba18aec12e697",
+  "active": "08c0b582eddea9f8",
   "lastOpenFiles": [
+    "diary/NOTES/2026-12-04 Fri.md",
+    "diary/NOTES/2026-11-11 Wed.md",
+    "肝海绵状血管瘤.md",
     "肝细胞癌.md",
     "大肠息肉.md",
-    "肝海绵状血管瘤.md",
     "肝血色病.md",
     "流感.md",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
@@ -370,8 +358,6 @@
     "胰腺炎.md",
     "镇静催眠.md",
     "胃癌.md",
-    "消化腺分泌.md",
-    "胃炎.md",
     "attachments/Pasted image 20261202201616.png",
     "attachments/腹腔防粘连材料xmind/91d8c21c5ffd3bbd7309fa39d3151a80300311ee6515554e8102326755c09e05.png",
     "attachments/腹腔防粘连材料xmind/235b34d8cc441f3cd2c6d43682b3e257257c5783183631abe72b2fdcf9a72100.png",
