@@ -52,20 +52,6 @@
             }
           },
           {
-            "id": "7fe81f3b51ddb0f8",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
-                "page": 1,
-                "zoom": 1
-              },
-              "icon": "lucide-file-text",
-              "title": "过氧化氢诱导RAW氧化应激"
-            }
-          },
-          {
             "id": "e9670ac0d92d5047",
             "type": "leaf",
             "state": {
@@ -77,6 +63,20 @@
               },
               "icon": "lucide-file",
               "title": "流感"
+            }
+          },
+          {
+            "id": "b51ba18aec12e697",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "大肠息肉.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "大肠息肉"
             }
           },
           {
@@ -94,7 +94,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -236,7 +236,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
+                "file": "大肠息肉.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -336,12 +336,12 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "7fe81f3b51ddb0f8",
+  "active": "b51ba18aec12e697",
   "lastOpenFiles": [
-    "氧化应激细胞模型.md",
     "流感.md",
-    "传单.md",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
+    "氧化应激细胞模型.md",
+    "传单.md",
     "attachments/75193e09a5bc4934fa6cb140c742b4e9_MD5.jpg",
     "attachments/Pasted image 20261203194554.png",
     "attachments/a5ff8e881d605215fc1697b2b5d60805_MD5.jpg",
