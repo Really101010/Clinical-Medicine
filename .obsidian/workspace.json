@@ -57,12 +57,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "大肠息肉.md",
+                "file": "diary/NOTES/2026-12-05 Sat.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "大肠息肉"
+              "title": "2026-12-05 Sat"
             }
           }
         ],
@@ -208,7 +208,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "大肠息肉.md",
+                "file": "diary/NOTES/2026-12-05 Sat.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -310,6 +310,9 @@
   },
   "active": "e9670ac0d92d5047",
   "lastOpenFiles": [
+    "肝硬化.md",
+    "diary/NOTES/2026-12-05 Sat.md",
+    "大肠息肉.md",
     "胆石症.md",
     "胃食管反流病.md",
     "胰腺炎.md",
@@ -325,7 +328,6 @@
     "diary/NOTES/2026-12-04 Fri.md",
     "diary/NOTES/2026-11-11 Wed.md",
     "肝海绵状血管瘤.md",
-    "大肠息肉.md",
     "肝血色病.md",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
     "氧化应激细胞模型.md",
@@ -342,8 +344,6 @@
     "肠套叠.md",
     "消化道溃疡.md",
     "肛裂.md",
-    "便秘.md",
-    "肝性脑病.md",
     "attachments/fissure_position.svg",
     "attachments/Pasted image 20261202201616.png",
     "attachments/腹腔防粘连材料xmind/91d8c21c5ffd3bbd7309fa39d3151a80300311ee6515554e8102326755c09e05.png",
