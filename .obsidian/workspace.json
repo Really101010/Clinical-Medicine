@@ -57,12 +57,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "流感.md",
+                "file": "胰腺炎.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "流感"
+              "title": "胰腺炎"
             }
           }
         ],
@@ -208,7 +208,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "流感.md",
+                "file": "胰腺炎.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -310,8 +310,8 @@
   },
   "active": "e9670ac0d92d5047",
   "lastOpenFiles": [
-    "痔.md",
     "流感.md",
+    "痔.md",
     "副伤寒.md",
     "热型及临床意义.md",
     "attachments/ed96a74129813aaa556e181d5d124e85_MD5.jpg",
