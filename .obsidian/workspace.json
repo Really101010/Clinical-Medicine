@@ -71,12 +71,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "腹外疝.md",
+                "file": "胰腺炎.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "腹外疝"
+              "title": "胰腺炎"
             }
           }
         ],
@@ -222,7 +222,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "腹外疝.md",
+                "file": "胰腺炎.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -324,9 +324,9 @@
   },
   "active": "7753be84b7c055ef",
   "lastOpenFiles": [
+    "腹外疝.md",
     "diary/NOTES/2026-12-05 Sat.md",
     "diary/NOTES/attachments/7605bdd1d1fb99e9d388404fdaf5e64f_MD5.jpg",
-    "腹外疝.md",
     "肝硬化.md",
     "大肠息肉.md",
     "胆石症.md",
