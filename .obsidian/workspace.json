@@ -64,9 +64,23 @@
               "icon": "lucide-file",
               "title": "2026-12-05 Sat"
             }
+          },
+          {
+            "id": "7753be84b7c055ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "腹外疝.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "腹外疝"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -208,7 +222,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "diary/NOTES/2026-12-05 Sat.md",
+                "file": "腹外疝.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -308,10 +322,12 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "e9670ac0d92d5047",
+  "active": "7753be84b7c055ef",
   "lastOpenFiles": [
-    "肝硬化.md",
     "diary/NOTES/2026-12-05 Sat.md",
+    "diary/NOTES/attachments/7605bdd1d1fb99e9d388404fdaf5e64f_MD5.jpg",
+    "腹外疝.md",
+    "肝硬化.md",
     "大肠息肉.md",
     "胆石症.md",
     "胃食管反流病.md",
@@ -321,7 +337,6 @@
     "副伤寒.md",
     "热型及临床意义.md",
     "attachments/ed96a74129813aaa556e181d5d124e85_MD5.jpg",
-    "腹外疝.md",
     "结直肠癌.md",
     "肝细胞癌.md",
     "传单.md",
@@ -343,11 +358,9 @@
     "倾倒综合征.md",
     "肠套叠.md",
     "消化道溃疡.md",
-    "肛裂.md",
     "attachments/fissure_position.svg",
     "attachments/Pasted image 20261202201616.png",
     "attachments/腹腔防粘连材料xmind/91d8c21c5ffd3bbd7309fa39d3151a80300311ee6515554e8102326755c09e05.png",
-    "attachments/腹腔防粘连材料xmind/235b34d8cc441f3cd2c6d43682b3e257257c5783183631abe72b2fdcf9a72100.png",
     "attachments/腹腔防粘连材料xmind",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf",
