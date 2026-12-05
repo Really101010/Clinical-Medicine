@@ -71,12 +71,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "腹外疝.md",
+                "file": "胃食管反流病.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "腹外疝"
+              "title": "胃食管反流病"
             }
           }
         ],
@@ -222,7 +222,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "腹外疝.md",
+                "file": "胃食管反流病.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -324,11 +324,11 @@
   },
   "active": "7753be84b7c055ef",
   "lastOpenFiles": [
+    "腹外疝.md",
     "溃疡性结肠炎.md",
     "肛瘘.md",
     "胰腺炎.md",
     "功能性消化不良.md",
-    "腹外疝.md",
     "diary/NOTES/2026-12-05 Sat.md",
     "diary/NOTES/attachments/7605bdd1d1fb99e9d388404fdaf5e64f_MD5.jpg",
     "肝硬化.md",
