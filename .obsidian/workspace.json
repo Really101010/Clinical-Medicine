@@ -14,10 +14,10 @@
               "type": "pdf",
               "state": {
                 "file": "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
-                "page": 71,
-                "left": 710,
-                "top": -17,
-                "zoom": 0.8924418604651163
+                "page": 72,
+                "left": 65,
+                "top": -9,
+                "zoom": 1.9295157259651459
               },
               "icon": "lucide-file-text",
               "title": "传染病学学习指导与习题集-第3版-全书签"
@@ -37,8 +37,7 @@
               "title": "消化系统疾病"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -180,7 +179,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "消化系统疾病.md",
+                "file": "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -195,7 +194,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "消化系统疾病.md"
+                "file": "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
@@ -258,7 +257,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 503.388916015625
+    "width": 503.388916015625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -280,8 +280,9 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "39a7a9545ce5370f",
+  "active": "0235d9e3cc69d8f8",
   "lastOpenFiles": [
+    "消化系统疾病.md",
     "黑热病.md",
     "发热.md",
     "热型及临床意义.md",
@@ -309,7 +310,6 @@
     "痔.md",
     "副伤寒.md",
     "attachments/ed96a74129813aaa556e181d5d124e85_MD5.jpg",
-    "结直肠癌.md",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
     "attachments/75193e09a5bc4934fa6cb140c742b4e9_MD5.jpg",
     "attachments/Pasted image 20261203194554.png",
