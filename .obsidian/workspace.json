@@ -43,12 +43,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "消化系统疾病.md",
+                "file": "肝功能检查.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "消化系统疾病"
+              "title": "肝功能检查"
             }
           }
         ],
@@ -297,14 +297,16 @@
   },
   "active": "3d8d7ee5dc57a60c",
   "lastOpenFiles": [
-    "重型肝炎.md",
+    "肝功能检查.md",
+    "消化系统疾病.md",
+    "精神病学.md",
     "胰腺炎.md",
+    "重型肝炎.md",
     "慢性胰腺炎.md",
     "肠梗阻.md",
     "动画.md",
     "attachments/9535d9119f10addfcb832016ebf01ec2_MD5.jpg",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
-    "消化系统疾病.md",
     "黑热病.md",
     "发热.md",
     "热型及临床意义.md",
@@ -324,8 +326,6 @@
     "腹外疝.md",
     "肛瘘.md",
     "diary/NOTES/attachments/7605bdd1d1fb99e9d388404fdaf5e64f_MD5.jpg",
-    "肝硬化.md",
-    "大肠息肉.md",
     "attachments/ed96a74129813aaa556e181d5d124e85_MD5.jpg",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
     "attachments/75193e09a5bc4934fa6cb140c742b4e9_MD5.jpg",
