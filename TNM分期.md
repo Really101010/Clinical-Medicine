@@ -39,7 +39,7 @@ TNM 分期是恶性肿瘤的国际通用分期系统，由 UICC 与 AJCC 共同�
 
 #### 胃癌
 
-见[胃癌](胃癌.md)。<mark style="background-color: #705A16; color: white">T3 是穿透肌层达浆膜下结缔组织，尚未穿透脏层腹膜</mark>；穿透浆膜才是 T4a。
+见[胃癌](胃癌.md)。<mark style="background-color: #1A4F10; color: white">T3 是穿透肌层达浆膜下结缔组织，尚未穿透脏层腹膜</mark>；穿透浆膜才是 T4a。
 
 | 分期 | 定义 |
 | :--- | :--- |
@@ -90,7 +90,7 @@ TNM 分期是恶性肿瘤的国际通用分期系统，由 UICC 与 AJCC 共同�
 | N1  | 区域淋巴结转移，如肝门、肝十二指肠韧带、腔静脉旁、膈下      |
 | M1  | 远处转移                             |
 
-<mark style="background-color: #705A16; color: white">国内肝癌的临床决策多用 CNLC 或 BCLC 分期</mark>，TNM 主要用于病理报告与肿瘤登记，三套体系不要混用。
+<mark style="background-color: #1A4F10; color: white">国内肝癌的临床决策多用 CNLC 或 BCLC 分期</mark>，TNM 主要用于病理报告与肿瘤登记，三套体系不要混用。
 
 #### 胆囊癌
 
@@ -152,7 +152,7 @@ TNM 分期是恶性肿瘤的国际通用分期系统，由 UICC 与 AJCC 共同�
 
 #### 肾癌
 
-见[肾癌](肾癌.md)。<mark style="background-color: #705A16; color: white">7 cm 是 T1 与 T2 的分界，10 cm 再分 T2a 与 T2b</mark>；T3 的关键是"未突破 Gerota 筋膜"。
+见[肾癌](肾癌.md)。<mark style="background-color: #1A4F10; color: white">7 cm 是 T1 与 T2 的分界，10 cm 再分 T2a 与 T2b</mark>；T3 的关键是"未突破 Gerota 筋膜"。
 
 | 分期 | 定义 |
 | :--- | :--- |
@@ -244,7 +244,7 @@ TNM 分期是恶性肿瘤的国际通用分期系统，由 UICC 与 AJCC 共同�
 
 #### 乳腺癌
 
-见[乳腺癌](乳腺癌.md)。T 按最大径，但 <mark style="background-color: #705A16; color: white">T4 与大小无关，只按胸壁、皮肤侵犯判定</mark>。
+见[乳腺癌](乳腺癌.md)。T 按最大径，但 <mark style="background-color: #1A4F10; color: white">T4 与大小无关，只按胸壁、皮肤侵犯判定</mark>。
 
 | 分期 | 定义 |
 | :--- | :--- |

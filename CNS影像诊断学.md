@@ -61,7 +61,7 @@ i) 脊髓空洞症
 ### 脑血管造影DSA
 ——[脑血管疾病](脑血管病.md)（动脉瘤、动静脉畸形）<mark style="background-color: #705A16; color: white">诊断金标准</mark>
 ## 脑CT
-颅内疾病<mark style="background-color: #705A16; color: white">首选</mark>检查，以眦耳线为基线横断面扫描。
+颅内疾病<mark style="background-color: #1A4F10; color: white">首选</mark>检查，以眦耳线为基线横断面扫描。
 ### 增强检查
 对比剂<mark style="background-color: #1A4F10; color: white">有机碘</mark>，高密度影变白；
 > 使用含碘造影剂是由于其物理密度较低而影像密度较高，碘的原子序数较高（53），能有效吸收X射线，使注射造影剂的区域在CT图像中呈现高密度（亮白色）。

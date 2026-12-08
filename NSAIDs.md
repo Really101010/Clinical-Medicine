@@ -58,9 +58,9 @@ todo: "0"
 > NSAIDS和感冒药在用于退烧时注意不要联合使用；用中药的时候也要特别注意
 #### 药理作用与临床应用
 ##### <span style="font-size: 16px; color: #FF0000">解热镇痛</span><span style="font-size: 16px; color: #FF0000">缓和持久，抗炎弱</span>
-<mark style="background-color: #705A16; color: white">无抗风湿、抗血栓作用</mark><mark style="background-color: #705A16; color: white">；</mark>
+<mark style="background-color: #1A4F10; color: white">无抗风湿、抗血栓作用</mark><mark style="background-color: #1A4F10; color: white">；</mark>
 感冒发烧、头痛、神经痛、肌肉痛等；
-<mark style="background-color: #3F4B5E; color: white">无明显胃肠刺激作用，也不会引起凝血障碍</mark>，故对<mark style="background-color: #705A16; color: white">无法使用阿司匹林的头痛发热患者</mark>，适用本药。
+<mark style="background-color: #3F4B5E; color: white">无明显胃肠刺激作用，也不会引起凝血障碍</mark>，故对<mark style="background-color: #1A4F10; color: white">无法使用阿司匹林的头痛发热患者</mark>，适用本药。
 #### 不良反应
 短期使用不良反应较轻，常见恶心[呕吐](呕吐.md)，偶见粒细胞缺乏、[皮疹](皮疹.md)、[贫血](贫血.md)等过敏症状；
 <span style="font-size: 16px; color: #FF0000">过量</span>用药引起<span style="font-size: 16px; color: #FF0000">肝损害</span>；
@@ -82,7 +82,7 @@ todo: "0"
 过敏反应： “阿司匹林哮喘者”禁用。
 芳基丙酸类——布洛芬（ ibuprofen ） / 芬必得
 药理作用与临床应用：明显的抗炎、解热、镇痛、抗风湿作用 （<span style="font-size: 16px; color: #FF0000">抗炎作用突出</span>）
-<mark style="background-color: #705A16; color: white">可进入滑膜腔，主要用于治疗风湿和类风湿性关节炎</mark>，也可用于镇痛。
+<mark style="background-color: #1A4F10; color: white">可进入滑膜腔，主要用于治疗风湿和类风湿性关节炎</mark>，也可用于镇痛。
 ##### 不良反应
 胃肠道反应较轻，病人较易耐受，但长期应用仍可引起胃出血、溃疡；
 偶见视力障碍。
@@ -97,9 +97,9 @@ todo: "0"
 偶见头晕、水肿、胃部不适等；不宜长期服用，可引起胃溃疡及大出血
 #### 烷酮类：Nabumetone
 前体药，<span style="font-size: 16px; color: #FF0000">prodrug，肝功损伤时不可用</span>
-选择性COX-2抑制药： <mark style="background-color: #705A16; color: white">尼美舒利、塞来昔布（Celecoxib）</mark>
+选择性COX-2抑制药： <mark style="background-color: #1A4F10; color: white">尼美舒利、塞来昔布（Celecoxib）</mark>
 关键记忆：选择性COX-2抑制药；解热、镇痛、抗炎；常用于类风湿关节炎和骨关节炎；一般不良反应较少，但塞来昔布可引起<span style="font-size: 16px; color: #FF0000">严重的心血管不良反应。因为COX-2也不仅是诱导酶，它也可以作为结构酶。</span>
-传统的药物大多为非选择性的COX抑制药，<span style="font-size: 16px; color: #FF0000">抑制COX-1后常涉及临床常见的不良反应</span>，如<mark style="background-color: #705A16; color: white">胃肠道反应、凝血障碍、肾功能损害</mark>等，<span style="font-size: 16px; color: #FF0000">选择性COX-2抑制药没有或只有一点这些不良反应。</span>
+传统的药物大多为非选择性的COX抑制药，<span style="font-size: 16px; color: #FF0000">抑制COX-1后常涉及临床常见的不良反应</span>，如<mark style="background-color: #1A4F10; color: white">胃肠道反应、凝血障碍、肾功能损害</mark>等，<span style="font-size: 16px; color: #FF0000">选择性COX-2抑制药没有或只有一点这些不良反应。</span>
 ##### 尼美舒利
 解热、镇痛、抗炎；常用于类风湿关节炎和骨关节炎
 对COX-2的选择性抑制作用较强，因此相比布洛芬、对乙酰氨基酚，其抗炎作用强，副作用小；胃肠道不良反应少而轻微。儿童发热慎用。

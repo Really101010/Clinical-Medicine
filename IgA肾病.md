@@ -3,7 +3,7 @@ aliases:
   - IgA nephropathy
   - Berger病
 ---
-病因和发病机制：<mark style="background-color: #705A16; color: white">又称Berger病</mark>，原因不明的一类疾病；是<span style="font-size: 16px; color: #FF0000">发病率最高</span>的GN；推测发病机制是由于IgA的合成，分泌或清除发生了先天性缺陷。
+病因和发病机制：<mark style="background-color: #1A4F10; color: white">又称Berger病</mark>，原因不明的一类疾病；是<span style="font-size: 16px; color: #FF0000">发病率最高</span>的GN；推测发病机制是由于IgA的合成，分泌或清除发生了先天性缺陷。
 病理变化：以<mark style="background-color: #1A4F10; color: white">系膜区的增生和IgA 沉积</mark>为特点。<span style="font-size: 16px; color: #FAF9C6">可涉及肾小球肾炎几乎所有病理类型</span>
 仅IgA1可导致肾脏内免疫复合物的沉积
 临床病理联系：
