@@ -20,8 +20,37 @@
               "icon": "lucide-file",
               "title": "感染性疾病（双语）大纲"
             }
+          },
+          {
+            "id": "80636f70aa507d20",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "发热.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "发热"
+            }
+          },
+          {
+            "id": "40615b0c72cf165a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "钩体病.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "钩体病"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       },
       {
         "id": "9ee0bcc96bc4c9f3",
@@ -34,10 +63,10 @@
               "type": "pdf",
               "state": {
                 "file": "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
-                "page": 1,
-                "left": -15,
-                "top": 795,
-                "zoom": 0.9276797537044182
+                "page": 107,
+                "left": 717,
+                "top": -16,
+                "zoom": 0.9273255813953489
               },
               "icon": "lucide-file-text",
               "title": "传染病学学习指导与习题集-第3版-全书签"
@@ -286,17 +315,17 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "94fbf11124ecd17f",
+  "active": "40615b0c72cf165a",
   "lastOpenFiles": [
+    "发热.md",
+    "感染性疾病（双语）大纲.md",
+    "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "流行性出血热.md",
     "皮疹.md",
-    "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "登革热.md",
-    "感染性疾病（双语）大纲.md",
     "流行性腮腺炎.md",
     "风疹.md",
     "麻疹.md",
-    "发热.md",
     "人感染H7N9禽流感.md",
     "人禽流感.md",
     "流感.md",
