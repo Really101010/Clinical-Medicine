@@ -48,11 +48,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
-                "page": 109,
-                "left": 296,
-                "top": -7,
-                "zoom": 0.96
+                "file": "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf"
               },
               "icon": "lucide-file-text",
               "title": "传染病学学习指导与习题集-第3版-全书签"
@@ -301,10 +297,10 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "bcc5a672ee9d5ccf",
+  "active": "94fbf11124ecd17f",
   "lastOpenFiles": [
-    "肝功能检查.md",
     "病毒性肝炎.md",
+    "肝功能检查.md",
     "肝炎.md",
     "感染性疾病（双语）大纲.md",
     "黄疸.md",
