@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "伤寒杆菌.md",
+                "file": "伤寒.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "伤寒杆菌"
+              "title": "伤寒"
             }
           }
         ],
@@ -281,6 +281,7 @@
   },
   "active": "59fc3d91b2a341fe",
   "lastOpenFiles": [
+    "伤寒杆菌.md",
     "伤寒.md",
     "感染性疾病（双语）大纲.md",
     "热型及临床意义.md",
@@ -307,7 +308,6 @@
     "麻疹.md",
     "人感染H7N9禽流感.md",
     "人禽流感.md",
-    "流感.md",
     "attachments/9535d9119f10addfcb832016ebf01ec2_MD5.jpg",
     "diary/NOTES/attachments/7605bdd1d1fb99e9d388404fdaf5e64f_MD5.jpg",
     "attachments/ed96a74129813aaa556e181d5d124e85_MD5.jpg",
