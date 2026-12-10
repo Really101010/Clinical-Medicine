@@ -22,26 +22,6 @@
             }
           }
         ]
-      },
-      {
-        "id": "9ee0bcc96bc4c9f3",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "94fbf11124ecd17f",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
-                "page": 1,
-                "zoom": 1
-              },
-              "icon": "lucide-file-text",
-              "title": "传染病学学习指导与习题集-第3版-全书签"
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -286,15 +266,20 @@
   },
   "active": "d5b5989746c01e9b",
   "lastOpenFiles": [
+    "感染性疾病.md",
+    "感染.md",
+    "感染性疾病（双语）大纲.md",
+    "copilot/copilot-conversations/肠道病变常见部位总结@20260622_093842.md",
+    "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
+    "_wb_写测试临时.md",
+    "腹泻.md",
     "囊尾蚴病.md",
     "恙虫病.md",
     "伤寒.md",
     "流行性出血热.md",
     "病毒性肝炎.md",
-    "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "肝功能检查.md",
     "肝炎.md",
-    "感染性疾病（双语）大纲.md",
     "黄疸.md",
     "钩体病.md",
     "吉兰-巴雷综合征.md",
@@ -308,11 +293,6 @@
     "人禽流感.md",
     "流感.md",
     "甲型H1N1流感.md",
-    "腹泻.md",
-    "PET-CT.md",
-    "手足口病.md",
-    "痔.md",
-    "消化系统疾病.md",
     "attachments/9535d9119f10addfcb832016ebf01ec2_MD5.jpg",
     "diary/NOTES/attachments/7605bdd1d1fb99e9d388404fdaf5e64f_MD5.jpg",
     "attachments/ed96a74129813aaa556e181d5d124e85_MD5.jpg",
