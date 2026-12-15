@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "神经系统疾病.md",
+                "file": "神经病学概论.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "神经系统疾病"
+              "title": "神经病学概论"
             }
           }
         ],
@@ -295,8 +295,8 @@
   },
   "active": "005eea24a624c518",
   "lastOpenFiles": [
-    "周围神经病.md",
     "神经系统疾病.md",
+    "周围神经病.md",
     "动画.md",
     "腹腔防粘连材料.md",
     "重型肝炎.md",
