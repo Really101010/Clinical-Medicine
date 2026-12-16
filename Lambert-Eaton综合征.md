@@ -13,7 +13,7 @@ aliases:
 - 自主神经功能障碍：口干、便秘、阳痿等，自主神经末梢同样存在钙通道抗体介导的递质释放障碍。
 
 #### 表现
-- <mark style="background-color: #1A4F10; color: white">四肢近端肌无力</mark>为主，脑神经支配肌少见受累。
+- 以<mark style="background-color: #1A4F10; color: white">四肢近端肌无力</mark>为主。
 - <mark style="background-color: #1A4F10; color: white">短暂活动后症状减轻</mark>。
 - 常伴腱反射减低和自主神经功能障碍。
 
