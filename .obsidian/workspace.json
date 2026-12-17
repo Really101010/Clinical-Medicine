@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "神经系统疾病.md",
+                "file": "谵妄.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "神经系统疾病"
+              "title": "谵妄"
             }
           }
         ],
@@ -295,6 +295,7 @@
   },
   "active": "78ed991e06d65311",
   "lastOpenFiles": [
+    "神经系统疾病.md",
     "腹腔防粘连材料.md",
     "急性脊髓炎.md",
     "三叉神经.md",
@@ -311,7 +312,6 @@
     "意识障碍.md",
     "神经病学概论.md",
     "无限流灵感.md",
-    "神经系统疾病.md",
     "周围神经病.md",
     "动画.md",
     "重型肝炎.md",
