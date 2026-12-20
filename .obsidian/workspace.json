@@ -34,9 +34,25 @@
               "icon": "lucide-file",
               "title": "腹腔防粘连材料"
             }
+          },
+          {
+            "id": "767ac8f9055a5711",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
+                "page": 2,
+                "left": -13,
+                "top": 408,
+                "zoom": 1.2939376020535014
+              },
+              "icon": "lucide-file-text",
+              "title": "Adv Healthcare Materials - 2024 - Zhao - Injec"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -99,8 +115,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "7d38cd1fdadcd175",
@@ -279,11 +294,11 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "105bc07022957814",
+  "active": "767ac8f9055a5711",
   "lastOpenFiles": [
+    "腹腔防粘连材料.md",
     "谵妄.md",
     "神经系统疾病.md",
-    "腹腔防粘连材料.md",
     "急性脊髓炎.md",
     "三叉神经.md",
     "重症肌无力.md",
