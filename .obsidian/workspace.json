@@ -43,12 +43,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "癫痫.md",
+                "file": "颅内血肿.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "癫痫"
+              "title": "颅内血肿"
             }
           }
         ],
@@ -132,7 +132,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "肛裂.md",
+                "file": "颅内血肿.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -194,7 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "癫痫.md",
+                "file": "颅内血肿.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -268,12 +268,11 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 10
       }
     ],
     "direction": "horizontal",
-    "width": 503.388916015625,
-    "collapsed": true
+    "width": 374.5001220703125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -295,8 +294,12 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "35870e7713530065",
+  "active": "87cf4f0888c90373",
   "lastOpenFiles": [
+    "硬膜外血肿.md",
+    "癫痫.md",
+    "attachments/颈静脉孔区解剖手绘.jpg",
+    "attachments/桥小脑角区解剖.jpg",
     "自身免疫性脑炎.md",
     "单纯疱疹病毒性脑炎.md",
     "丛集性头痛.md",
@@ -309,7 +312,6 @@
     "喉返神经解剖.md",
     "attachments/01f8d79dc4776e1758df586af16032cd_MD5.jpg",
     "attachments/Pasted image 20261221101231.png",
-    "癫痫.md",
     "神经系统疾病.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "腹腔防粘连材料.md",
@@ -327,15 +329,12 @@
     "面神经.md",
     "脑脊液.md",
     "意识障碍.md",
-    "神经病学概论.md",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/9535d9119f10addfcb832016ebf01ec2_MD5.jpg",
     "diary/NOTES/attachments/7605bdd1d1fb99e9d388404fdaf5e64f_MD5.jpg",
     "attachments/ed96a74129813aaa556e181d5d124e85_MD5.jpg",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
     "attachments/75193e09a5bc4934fa6cb140c742b4e9_MD5.jpg",
-    "attachments/Pasted image 20261203194554.png",
-    "attachments/a5ff8e881d605215fc1697b2b5d60805_MD5.jpg",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf.crdownload",
     "attachments/腹腔防粘连材料xmind",
     "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf",
