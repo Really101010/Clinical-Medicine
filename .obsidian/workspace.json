@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "d5b5989746c01e9b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "感染性疾病（双语）大纲.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "感染性疾病（双语）大纲"
-            }
-          },
-          {
             "id": "105bc07022957814",
             "type": "leaf",
             "state": {
@@ -43,12 +29,26 @@
               "state": {
                 "file": "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
                 "page": 2,
-                "left": -13,
-                "top": 408,
-                "zoom": 1.2939376020535014
+                "left": -10,
+                "top": 318,
+                "zoom": 1.6719135325462477
               },
               "icon": "lucide-file-text",
               "title": "Adv Healthcare Materials - 2024 - Zhao - Injec"
+            }
+          },
+          {
+            "id": "35870e7713530065",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "癫痫.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "癫痫"
             }
           }
         ],
@@ -115,7 +115,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "7d38cd1fdadcd175",
@@ -193,7 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
+                "file": "癫痫.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -294,11 +295,16 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "767ac8f9055a5711",
+  "active": "35870e7713530065",
   "lastOpenFiles": [
+    "喉返神经解剖.md",
+    "attachments/01f8d79dc4776e1758df586af16032cd_MD5.jpg",
+    "attachments/Pasted image 20261221101231.png",
+    "癫痫.md",
+    "神经系统疾病.md",
+    "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "腹腔防粘连材料.md",
     "谵妄.md",
-    "神经系统疾病.md",
     "急性脊髓炎.md",
     "三叉神经.md",
     "重症肌无力.md",
@@ -322,8 +328,6 @@
     "ROS荧光照片处理.md",
     "荧光强度统计.md",
     "感染性疾病.md",
-    "发热伴血小板减少综合征.md",
-    "猴痘.md",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/9535d9119f10addfcb832016ebf01ec2_MD5.jpg",
     "diary/NOTES/attachments/7605bdd1d1fb99e9d388404fdaf5e64f_MD5.jpg",
@@ -332,8 +336,6 @@
     "attachments/75193e09a5bc4934fa6cb140c742b4e9_MD5.jpg",
     "attachments/Pasted image 20261203194554.png",
     "attachments/a5ff8e881d605215fc1697b2b5d60805_MD5.jpg",
-    "attachments/Pasted image 20261203194015.png",
-    "attachments/Pasted image 20261203190740.png",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf.crdownload",
     "attachments/腹腔防粘连材料xmind",
     "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf",
@@ -341,7 +343,6 @@
     "attachments/腹腔防粘连材料/A Bioinspired Defect-Tolerant Hydrogel.pdf",
     "attachments/ffa9d894608892d9a9c7ba7e9e1a5236_MD5.apng",
     "attachments/d22eeb711a5400fc1ea4312929bda19a_MD5.apng",
-    "attachments/喉返神经修复/Placental-Derived Connective Tissue Matrix Mediates Murine RLN regeneration.pdf",
     "Untitled.canvas",
     "未命名.canvas"
   ]
