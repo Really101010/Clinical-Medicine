@@ -6,3 +6,8 @@ tags:
 是由眼交感神经麻痹造成的疾病。
 <mark style="background-color: #705A16; color: white">典型的“三联症”</mark>表现为患侧眼睑下垂、瞳孔缩小以及面部少汗。
 另有同侧的<mark style="background-color: #1A4F10; color: white">眼球内陷</mark>、眼裂变小。
+#### 解剖
+交感神经在颈总动脉分叉处分为两支：一支随颈内动脉上行至眼部，另一支随颈外动脉上行至面部汗腺；分叉之前受损则眼部与面部汗腺均异常，颈内动脉或颅内病变不出现面部无汗（前额中央的促泌汗纤维仍随颈内动脉走行，例外）。
+面部促泌汗纤维自<mark style="background-color: #1A4F10; color: white">胸 2～胸 4 神经根</mark>发出。
+#### 鉴别
+完全性与不完全性的主要区别在于有无<mark style="background-color: #1A4F10; color: white">面部无汗</mark>；完全性病变可见于颈上交感神经节、颈 8～胸 1 脊髓侧角及交感神经中枢径路，眼裂狭小鉴别见[神经系统定位诊断](神经系统定位诊断.md)。
