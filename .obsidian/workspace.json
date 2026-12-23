@@ -38,7 +38,7 @@
             }
           },
           {
-            "id": "5a60db9919009707",
+            "id": "69c633be5f8ee607",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -53,9 +53,26 @@
               "icon": "lucide-file",
               "title": "神经系统定位诊断"
             }
+          },
+          {
+            "id": "558d7bad9e3565eb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Horner综合征.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Horner综合征"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -298,9 +315,13 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "5a60db9919009707",
+  "active": "558d7bad9e3565eb",
   "lastOpenFiles": [
+    "神经系统定位诊断.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
+    "attachments/脑干腹面_上丘与外侧膝状体.jpg",
+    "attachments/Horner综合征_促泌汗纤维走行.jpg",
+    "attachments/Horner综合征_交感神经通路.jpg",
     "Adie瞳孔.md",
     "Jackson癫痫.md",
     "Benedikt综合征.md",
@@ -308,7 +329,6 @@
     "闭锁综合征.md",
     "体象障碍.md",
     "丘脑综合征.md",
-    "神经系统定位诊断.md",
     "智力.md",
     "Korsakov综合征.md",
     "震颤谵妄.md",
@@ -334,10 +354,7 @@
     "attachments/Pasted image 20261215212307.png",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/9535d9119f10addfcb832016ebf01ec2_MD5.jpg",
-    "diary/NOTES/attachments/7605bdd1d1fb99e9d388404fdaf5e64f_MD5.jpg",
-    "attachments/ed96a74129813aaa556e181d5d124e85_MD5.jpg",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
-    "attachments/75193e09a5bc4934fa6cb140c742b4e9_MD5.jpg",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf.crdownload",
     "attachments/腹腔防粘连材料xmind",
     "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf",
