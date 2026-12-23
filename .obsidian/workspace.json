@@ -36,9 +36,26 @@
               "icon": "lucide-file-text",
               "title": "Adv Healthcare Materials - 2024 - Zhao - Injec"
             }
+          },
+          {
+            "id": "5a60db9919009707",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "神经系统定位诊断.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "神经系统定位诊断"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -281,8 +298,9 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "767ac8f9055a5711",
+  "active": "5a60db9919009707",
   "lastOpenFiles": [
+    "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "Adie瞳孔.md",
     "Jackson癫痫.md",
     "Benedikt综合征.md",
@@ -297,7 +315,6 @@
     "恶性综合征.md",
     "精神运动性兴奋.md",
     "假性痴呆.md",
-    "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "抗真菌药.md",
     "瞳孔.md",
     "阿罗瞳孔.md",
@@ -311,7 +328,6 @@
     "单纯疱疹病毒性脑炎.md",
     "丛集性头痛.md",
     "紧张型头痛.md",
-    "偏头痛.md",
     "attachments/01f8d79dc4776e1758df586af16032cd_MD5.jpg",
     "attachments/Pasted image 20261221101231.png",
     "attachments/72669be4a8add0a102ac79a256a52f57_MD5.jpg",
