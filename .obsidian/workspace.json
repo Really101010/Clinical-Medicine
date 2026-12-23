@@ -43,7 +43,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "神经系统定位诊断.md",
+                "file": "胰腺癌.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -51,7 +51,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "神经系统定位诊断"
+              "title": "胰腺癌"
             }
           }
         ],
@@ -300,8 +300,8 @@
   },
   "active": "69c633be5f8ee607",
   "lastOpenFiles": [
-    "Horner综合征.md",
     "神经系统定位诊断.md",
+    "Horner综合征.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "attachments/脑干腹面_上丘与外侧膝状体.jpg",
     "attachments/Horner综合征_促泌汗纤维走行.jpg",
