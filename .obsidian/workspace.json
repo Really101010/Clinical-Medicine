@@ -53,26 +53,9 @@
               "icon": "lucide-file",
               "title": "神经系统定位诊断"
             }
-          },
-          {
-            "id": "558d7bad9e3565eb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Horner综合征.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Horner综合征"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -315,8 +298,9 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "558d7bad9e3565eb",
+  "active": "69c633be5f8ee607",
   "lastOpenFiles": [
+    "Horner综合征.md",
     "神经系统定位诊断.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "attachments/脑干腹面_上丘与外侧膝状体.jpg",
