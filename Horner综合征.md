@@ -16,3 +16,9 @@ aliases:
 #### 图示
 ![Horner综合征交感神经通路与四联症](attachments/Horner综合征_交感神经通路.jpg)
 ![面部促泌汗纤维与眼交感神经纤维走行](attachments/Horner综合征_促泌汗纤维走行.jpg)
+
+
+
+
+
+
