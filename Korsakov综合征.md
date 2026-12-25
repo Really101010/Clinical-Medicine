@@ -3,10 +3,13 @@ tags:
   - psychology
 aliases:
   - 科尔萨科夫综合征
+  - 柯萨可夫综合征
   - 遗忘综合征
   - Korsakov syndrome
 ---
 #### 概念
 <mark style="background-color: #705A16; color: white">Korsakov 综合征</mark>（<mark style="background-color: #705A16; color: white">遗忘综合征</mark>）见于<mark style="background-color: #1A4F10; color: white">慢性酒精中毒</mark>，参见[记忆](记忆.md)的遗忘。
+是脑部器质性病变导致的<mark style="background-color: #1A4F10; color: white">选择性或局灶性认知功能障碍</mark>，以<mark style="background-color: #1A4F10; color: white">近事记忆障碍</mark>为主要或唯一临床表现。
 #### 表现
 <mark style="background-color: #1A4F10; color: white">识记能力障碍</mark>
+患者<mark style="background-color: #1A4F10; color: white">意识清晰</mark>，其他认知功能保持完好；为弥补记忆缺陷常出现<mark style="background-color: #705A16; color: white">错构</mark>与<mark style="background-color: #705A16; color: white">虚构</mark>，常搞错时间和地点。

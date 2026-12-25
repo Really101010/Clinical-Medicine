@@ -18,4 +18,4 @@ tags:
 **临床病理联系**
 	临床上患者表现为震颤、肌强直、运动减少、姿势及[[步态异常]]不稳（慌张步态）、起步及止步困难和假面具样面容等；字越写越小；
 	PD病程在10年以上，患者多死于继发感染或摔伤。
-<mark style="background-color: #1A4F10; color: white">静止性震颤</mark>为主要表现之一。
+<mark style="background-color: #1A4F10; color: white">静止性震颤</mark>（<mark style="background-color: #1A4F10; color: white">4～6Hz</mark>）为主要表现之一，伴<mark style="background-color: #705A16; color: white">小字征</mark>（书写字体越写越小）与前倾慌张步态。<mark style="background-color: #3F4B5E; color: white">前倾慌张步态</mark>为最特征体征。
