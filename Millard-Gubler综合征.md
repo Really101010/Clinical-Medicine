@@ -6,7 +6,7 @@ aliases:
   - 脑桥腹外侧综合征
   - Millard-Gubler syndrome
 ---
-脑桥腹外侧部损害称为<mark style="background-color: #705A16; color: white">Millard-Gubler综合征</mark>，定位见[脑干](脑干.md)。
+脑桥腹外侧部损害称为<mark style="background-color: #705A16; color: white">Millard-Gubler综合征</mark>，定位见[脑桥](脑桥.md)、[脑干](脑干.md)。
 以<mark style="background-color: #1A4F10; color: white">同侧展神经、面神经麻痹</mark>伴<mark style="background-color: #1A4F10; color: white">对侧中枢性偏瘫</mark>为特点。
 #### 临床表现
 - 展神经损害：患侧眼球不能外展

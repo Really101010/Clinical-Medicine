@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "79e5f08f2c613df7",
+        "id": "ae6ac10b369f4e6b",
         "type": "tabs",
         "children": [
           {
-            "id": "105bc07022957814",
+            "id": "20f0318160237092",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "腹腔防粘连材料.md",
+                "file": "Millard-Gubler综合征.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "腹腔防粘连材料"
+              "title": "Millard-Gubler综合征"
             }
           }
         ]
@@ -267,10 +267,16 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "105bc07022957814",
+  "active": "20f0318160237092",
   "lastOpenFiles": [
-    "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
+    "脑干.md",
+    "Claude综合征.md",
+    "Benedikt综合征.md",
+    "Weber综合征.md",
+    "中脑.md",
     "神经系统定位诊断.md",
+    "腹腔防粘连材料.md",
+    "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "Gerstmann综合征.md",
     "胰腺癌.md",
     "Horner综合征.md",
@@ -279,8 +285,6 @@
     "attachments/Horner综合征_交感神经通路.jpg",
     "Adie瞳孔.md",
     "Jackson癫痫.md",
-    "Benedikt综合征.md",
-    "Claude综合征.md",
     "闭锁综合征.md",
     "体象障碍.md",
     "丘脑综合征.md",
@@ -295,11 +299,8 @@
     "阿罗瞳孔.md",
     "延髓背外侧综合征.md",
     "颅内血肿.md",
-    "硬膜外血肿.md",
-    "癫痫.md",
     "attachments/颈静脉孔区解剖手绘.jpg",
     "attachments/桥小脑角区解剖.jpg",
-    "自身免疫性脑炎.md",
     "attachments/01f8d79dc4776e1758df586af16032cd_MD5.jpg",
     "attachments/Pasted image 20261221101231.png",
     "attachments/72669be4a8add0a102ac79a256a52f57_MD5.jpg",
