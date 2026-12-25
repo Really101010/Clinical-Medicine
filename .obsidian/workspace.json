@@ -38,12 +38,12 @@
             }
           },
           {
-            "id": "69c633be5f8ee607",
+            "id": "1a9ed7c95ba00aa5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "胰腺癌.md",
+                "file": "神经系统定位诊断.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -51,7 +51,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "胰腺癌"
+              "title": "神经系统定位诊断"
             }
           }
         ],
@@ -298,8 +298,9 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "69c633be5f8ee607",
+  "active": "1a9ed7c95ba00aa5",
   "lastOpenFiles": [
+    "胰腺癌.md",
     "神经系统定位诊断.md",
     "Horner综合征.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
@@ -331,7 +332,6 @@
     "自身免疫性脑炎.md",
     "单纯疱疹病毒性脑炎.md",
     "丛集性头痛.md",
-    "紧张型头痛.md",
     "attachments/01f8d79dc4776e1758df586af16032cd_MD5.jpg",
     "attachments/Pasted image 20261221101231.png",
     "attachments/72669be4a8add0a102ac79a256a52f57_MD5.jpg",
