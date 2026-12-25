@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "脑干"
             }
+          },
+          {
+            "id": "804e9efdb7730b4a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "闭锁综合征.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "闭锁综合征"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -267,10 +285,12 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "20f0318160237092",
+  "active": "804e9efdb7730b4a",
   "lastOpenFiles": [
-    "Raymond-Cestan综合征.md",
     "脑干.md",
+    "闭锁综合征.md",
+    "间脑.md",
+    "Raymond-Cestan综合征.md",
     "Millard-Gubler综合征.md",
     "Claude综合征.md",
     "Benedikt综合征.md",
@@ -287,7 +307,6 @@
     "attachments/Horner综合征_交感神经通路.jpg",
     "Adie瞳孔.md",
     "Jackson癫痫.md",
-    "闭锁综合征.md",
     "体象障碍.md",
     "丘脑综合征.md",
     "智力.md",
@@ -298,7 +317,6 @@
     "假性痴呆.md",
     "抗真菌药.md",
     "瞳孔.md",
-    "阿罗瞳孔.md",
     "attachments/颈静脉孔区解剖手绘.jpg",
     "attachments/桥小脑角区解剖.jpg",
     "attachments/01f8d79dc4776e1758df586af16032cd_MD5.jpg",
