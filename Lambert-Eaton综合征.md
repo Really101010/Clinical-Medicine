@@ -17,5 +17,5 @@ aliases:
 - <mark style="background-color: #1A4F10; color: white">短暂活动后症状减轻</mark>。
 - 常伴腱反射减低和自主神经功能障碍。
 
-#### 鉴别
+#### 鉴别 #comparison
 与重症肌无力的靶位、活动后变化、受累肌群、腱反射和自主神经表现对照见[神经肌肉接头疾病](神经肌肉接头疾病.md)。
