@@ -25,12 +25,12 @@
             }
           },
           {
-            "id": "804e9efdb7730b4a",
+            "id": "13df5cbffa4dccb7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "闭锁综合征.md",
+                "file": "延髓.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "闭锁综合征"
+              "title": "延髓"
             }
           }
         ],
@@ -285,13 +285,13 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "804e9efdb7730b4a",
+  "active": "13df5cbffa4dccb7",
   "lastOpenFiles": [
     "脑干.md",
     "闭锁综合征.md",
+    "Millard-Gubler综合征.md",
     "间脑.md",
     "Raymond-Cestan综合征.md",
-    "Millard-Gubler综合征.md",
     "Claude综合征.md",
     "Benedikt综合征.md",
     "Weber综合征.md",
