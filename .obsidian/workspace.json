@@ -4,45 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "ae6ac10b369f4e6b",
+        "id": "364f808eb29f34f4",
         "type": "tabs",
         "children": [
           {
-            "id": "20f0318160237092",
+            "id": "8a14912c59fc3d18",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "脑干.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "脑干"
-            }
-          },
-          {
-            "id": "13df5cbffa4dccb7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "延髓.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "延髓"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -285,9 +260,10 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "13df5cbffa4dccb7",
+  "active": "8a14912c59fc3d18",
   "lastOpenFiles": [
     "脑干.md",
+    "延髓.md",
     "闭锁综合征.md",
     "Millard-Gubler综合征.md",
     "间脑.md",
@@ -316,7 +292,6 @@
     "精神运动性兴奋.md",
     "假性痴呆.md",
     "抗真菌药.md",
-    "瞳孔.md",
     "attachments/颈静脉孔区解剖手绘.jpg",
     "attachments/桥小脑角区解剖.jpg",
     "attachments/01f8d79dc4776e1758df586af16032cd_MD5.jpg",
