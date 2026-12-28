@@ -3,6 +3,7 @@ tags:
   - Neurology
 aliases:
   - 脑桥被盖下部综合征
+  - 小脑上动脉综合征
   - Raymond-Cestan syndrome
 ---
 脑桥背外侧部损害称为<mark style="background-color: #705A16; color: white">Raymond-Cestan综合征</mark>，定位见[脑桥](脑桥.md)、[脑干](脑干.md)。

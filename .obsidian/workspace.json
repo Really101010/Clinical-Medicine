@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "脑梗死"
             }
+          },
+          {
+            "id": "70466241e17e4224",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "钾代谢障碍.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "钾代谢障碍"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -58,7 +76,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "横纹肌溶解",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -267,8 +285,11 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "8a14912c59fc3d18",
+  "active": "70466241e17e4224",
   "lastOpenFiles": [
+    "脑梗死.md",
+    "甲型H1N1流感.md",
+    "奥司他韦.md",
     "肝脏含脂病变.md",
     "硫必利.md",
     "氟哌啶醇.md",
@@ -292,9 +313,6 @@
     "Jackson综合征.md",
     "延髓内侧综合征.md",
     "脑干.md",
-    "延髓.md",
-    "闭锁综合征.md",
-    "Millard-Gubler综合征.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "attachments/脑干腹面_上丘与外侧膝状体.jpg",
     "attachments/Horner综合征_促泌汗纤维走行.jpg",
