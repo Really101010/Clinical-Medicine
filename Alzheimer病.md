@@ -25,3 +25,5 @@ tags:
 	以<mark style="background-color: #1A4F10; color: white">进行性痴呆</mark>为主要临床表现。多在50岁以后起病，本病多为散发，但至少5%~10%为家族性。
 	临床表现为<mark style="background-color: #1A4F10; color: white">进行性精神状态衰变</mark>，包括记忆、智力、定向、判断力、情感障碍和行为失常等认知功能障碍的表现，后期患者可陷人木僵状态。
 	患者通常在发病后5~10年内死于<mark style="background-color: #1A4F10; color: white">继发感染和全身衰竭</mark>。
+#### 鉴别 #comparison
+与[血管性痴呆](血管性痴呆.md)鉴别：<mark style="background-color: #1A4F10; color: white">早期出现人格改变</mark>支持阿尔茨海默病，早期人格相对保留支持血管性痴呆；Hachinski 缺血量表小于 4 分提示阿尔茨海默病，大于 7 分提示血管性痴呆。分类见[认知障碍](认知障碍.md)。
