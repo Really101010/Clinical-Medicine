@@ -8,7 +8,58 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c732b24794284f98",
+            "id": "40ff0a15354d6b65",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓亚急性联合变性.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓亚急性联合变性"
+            }
+          },
+          {
+            "id": "f442522e68eb6a91",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓血管疾病.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓血管疾病"
+            }
+          },
+          {
+            "id": "a275dc17ccf59ee1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓粘连性蛛网膜炎.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓粘连性蛛网膜炎"
+            }
+          },
+          {
+            "id": "89e4b6f6a2ef2539",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -25,7 +76,7 @@
             }
           },
           {
-            "id": "7c9a326504a447a3",
+            "id": "8b59ecfef43e45fc",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -39,23 +90,6 @@
               },
               "icon": "lucide-file",
               "title": "脊髓痨"
-            }
-          },
-          {
-            "id": "1a50bb9e7c824ea0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "不自主运动.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "不自主运动"
             }
           },
           {
@@ -364,7 +398,8 @@
               "title": "视神经"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -605,14 +640,15 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "c732b24794284f98",
+  "active": "f442522e68eb6a91",
   "lastOpenFiles": [
+    "脊髓亚急性联合变性.md",
+    "不自主运动.md",
+    "脊髓痨.md",
+    "多发性神经病.md",
     "脊髓粘连性蛛网膜炎.md",
     "脊髓血管疾病.md",
-    "脊髓亚急性联合变性.md",
-    "多发性神经病.md",
-    "脊髓痨.md",
-    "不自主运动.md",
+    "吉兰-巴雷综合征.md",
     "Parkinson 病.md",
     "抗帕金森病药与抗老年痴呆药.md",
     "卡比多巴.md",
@@ -628,7 +664,6 @@
     "脊髓半切征.md",
     "脊髓空洞症.md",
     "脊髓灰质炎.md",
-    "吉兰-巴雷综合征.md",
     "巨幼细胞性贫血.md",
     "视神经.md",
     "attachments/图2-17_脊髓横断面传导束排列.png",
