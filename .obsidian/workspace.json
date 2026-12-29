@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "抗真菌药.md",
+                "file": "脑干.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,11 +38,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "抗真菌药"
+              "title": "脑干"
+            }
+          },
+          {
+            "id": "4685bc09d59ba972",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "三叉神经.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "三叉神经"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -285,11 +302,19 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "70466241e17e4224",
+  "active": "4685bc09d59ba972",
   "lastOpenFiles": [
-    "真菌病.md",
-    "脑脊液.md",
+    "异染性脑白质营养不良.md",
+    "视神经脊髓炎.md",
+    "神经莱姆病.md",
+    "进行性多灶性白质脑病.md",
     "脑干.md",
+    "脑脊液.md",
+    "真菌病.md",
+    "抗真菌药.md",
+    "重型肝炎.md",
+    "急性重型肝炎.md",
+    "肝癌.md",
     "风湿热.md",
     "Benedikt综合征.md",
     "Claude综合征.md",
@@ -305,14 +330,6 @@
     "硫必利.md",
     "氟哌啶醇.md",
     "氨磺必利.md",
-    "分裂情感性精神障碍.md",
-    "妄想性障碍.md",
-    "短暂精神病性障碍.md",
-    "电抽搐治疗.md",
-    "东莨菪碱.md",
-    "苯海索.md",
-    "高泌乳素血症.md",
-    "锥体外系不良反应.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "attachments/脑干腹面_上丘与外侧膝状体.jpg",
     "attachments/Horner综合征_促泌汗纤维走行.jpg",
