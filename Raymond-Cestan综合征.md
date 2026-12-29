@@ -9,7 +9,7 @@ aliases:
 脑桥背外侧部损害称为<mark style="background-color: #705A16; color: white">Raymond-Cestan综合征</mark>，定位见[脑桥](脑桥.md)、[脑干](脑干.md)。
 以<mark style="background-color: #1A4F10; color: white">同侧展神经、面神经麻痹</mark>和<mark style="background-color: #1A4F10; color: white">交叉性感觉障碍</mark>为重要线索。
 #### 临床表现
-- 前庭神经核损害：眩晕、恶心、呕吐、眼震
+- 前庭神经核损害：眩晕、恶心、呕吐、[眼震](眼震.md)
 - 展神经损害：患侧眼球不能外展
 - 面神经核损害：患侧面肌麻痹
 - 脑桥侧视中枢及内侧纵束损害：双眼向患侧注视不能
