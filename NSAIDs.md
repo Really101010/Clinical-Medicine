@@ -19,14 +19,14 @@ todo: "0"
 ![※原理（这张图必须掌握）-1|627](attachments/23a73a9aea05a3a3d50f48bfafb80eb5_MD5.jpg)
 ![※原理（这张图必须掌握）-2|627](attachments/0f03d014ca2363fe03827271c004ad02_MD5.jpg)
 ##### 1.抗炎作用：
-##### 针对[[PGE₂]]、[LTs](LTs.md)
+##### 针对[PGE₂](PGE₂.md)、[LTs](LTs.md)
 在[炎症](炎症.md)反应中，膜磷脂在PLA2催化下释放出花生四烯酸；
 花生四烯酸经[环氧化酶](COX.md)作用生成[前列腺素](PG.md)、[血栓素](TXA₂.md)；
 ###### 花生四烯酸经[脂氧化酶](脂氧合酶.md)作用生成[白三烯](LTs.md)等物质
 注意<mark style="background-color: #1A4F10; color: white">PGI2与TXA2的相互拮抗</mark>，[TXA₂](TXA₂.md)/[PGI₂](PGI₂.md)<mark style="background-color: #705A16; color: white">比值</mark>决定了凝血功能情况。其中<span style="font-weight: bold;">血小板比血管内皮</span>对COX抑制剂更敏感。这里有剂量平衡问题。<mark style="background-color: #1A4F10; color: white">小剂量抑制血小板中TXA2，抗凝血；大剂量抑制血管内皮PGI2，致血栓。</mark>
-注意[脂氧酶](脂氧合酶.md)（[LTs](LTs.md)生成）与[环氧酶](COX.md)（[[PG]]、[[TXA₂]]）通路的相互平衡。抑制后者，可能前者增强失衡，<span style="font-size: 16px; color: #FF0000">阿斯匹林哮喘</span>原理。
+注意[脂氧酶](脂氧合酶.md)（[LTs](LTs.md)生成）与[环氧酶](COX.md)（[PG](PG.md)、[TXA₂](TXA₂.md)）通路的相互平衡。抑制后者，可能前者增强失衡，<span style="font-size: 16px; color: #FF0000">阿斯匹林哮喘</span>原理。
 #### 药理作用
-##### 1. [[解热]] ：
+##### 1. [解热](解热.md) ：
 下丘脑对体温调节中枢发放的上调/致热信号介质——[PGE₂](PGE₂.md)
 ![1. 解热 antipyretic effect：下丘脑对体温调节中枢发放的上调/致热信号介质——PGE2-1](attachments/ed7aca231cc86ddef448c311fca21086_MD5.png)
 ![1. 解热 antipyretic effect：下丘脑对体温调节中枢发放的上调/致热信号介质——PGE2-2](attachments/f1a857efc4a6f1342ab118e20ec9f60f_MD5.png)
@@ -49,7 +49,7 @@ todo: "0"
 机制：<span style="font-size: 16px; color: #FF0000">抑制PG的合成</span>，减轻[炎症](炎症.md)反应的红、肿、热、痛，产生抗炎抗风湿作用，<span style="font-size: 16px; color: #FF0000">控制</span>症状（<mark style="background-color: #3F4B5E; color: white">不能根治、也不能防治病情的发展</mark>）
 #### 二．非选择性COX抑制药（non COX-selective NSAIDs）
 #### 1. 水杨酸类Salicylic acid：
-#### ![[阿司匹林]]
+#### [阿司匹林](阿司匹林.md)
 
 三． 苯胺类——对乙酰氨基酚（acetaminophen）/扑热息痛（paracetamol）
 #### 体内过程
