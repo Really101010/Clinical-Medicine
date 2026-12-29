@@ -93,7 +93,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "横纹肌溶解",
+                "query": "环形红斑",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -139,7 +139,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
+                "file": "系统性红斑狼疮.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -216,7 +216,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "动画.md"
+                "file": "系统性红斑狼疮.md"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
@@ -274,13 +274,11 @@
               "title": "Calendar"
             }
           }
-        ],
-        "currentTab": 10
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 374.5001220703125,
-    "collapsed": true
+    "width": 610.6111450195312
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -304,6 +302,13 @@
   },
   "active": "4685bc09d59ba972",
   "lastOpenFiles": [
+    "关节疼痛.md",
+    "风湿小体.md",
+    "风湿.md",
+    "舞蹈病.md",
+    "不自主运动.md",
+    "亨廷顿舞蹈病.md",
+    "系统性红斑狼疮.md",
     "三叉神经.md",
     "异染性脑白质营养不良.md",
     "视神经脊髓炎.md",
@@ -323,13 +328,6 @@
     "血管性痴呆.md",
     "认知障碍.md",
     "脑血管介入诊疗.md",
-    "钾代谢障碍.md",
-    "脑梗死.md",
-    "甲型H1N1流感.md",
-    "奥司他韦.md",
-    "肝脏含脂病变.md",
-    "硫必利.md",
-    "氟哌啶醇.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "attachments/脑干腹面_上丘与外侧膝状体.jpg",
     "attachments/Horner综合征_促泌汗纤维走行.jpg",
