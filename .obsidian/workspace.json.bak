@@ -1,0 +1,319 @@
+{
+  "main": {
+    "id": "331b3d9278c6dc1d",
+    "type": "split",
+    "children": [
+      {
+        "id": "da49dfb38ced319a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "63246c02d6c69d80",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "视神经.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "视神经"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "87da3e3eb0932b30",
+    "type": "split",
+    "children": [
+      {
+        "id": "0be6db1bf1448a26",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7243504edeb95e8c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTimeReverse",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "04b666b21309cdcf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4dddbdaeae500337",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "7d38cd1fdadcd175",
+    "type": "split",
+    "children": [
+      {
+        "id": "4be4212bffbf07bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5cbeac4edc168c37",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "视神经.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "bc97a2b3e2a59bed",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "肛裂.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "43a0019c260b33a8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c6c99852c318eea8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e6e347921cdbdc96",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "cc0a131adb378091",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "系统性红斑狼疮.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
+          },
+          {
+            "id": "23c48133e67d81df",
+            "type": "leaf",
+            "state": {
+              "type": "github-copilot-chat-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "github-copilot-chat-view"
+            }
+          },
+          {
+            "id": "fd9645fd922d0d49",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-chat-view",
+              "state": {},
+              "icon": "message-square",
+              "title": "Copilot"
+            }
+          },
+          {
+            "id": "baa9cb17cf38e9ee",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "0b5686cc215e9924",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "attachments/喉返神经修复/单侧喉返神经切断后甲杓肌结构与酶学变化的实验性研究_何双八.pdf"
+              },
+              "icon": "lucide-info",
+              "title": "File properties"
+            }
+          },
+          {
+            "id": "87cf4f0888c90373",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 610.6111450195312,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "command-palette:Open command palette": false,
+      "templates:Insert template": false,
+      "audio-recorder:Start/stop recording": false,
+      "workspaces:Manage workspace layouts": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
+      "copilot:Open Copilot Chat": false,
+      "obsidian-git:Open Git source control": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
+    }
+  },
+  "active": "63246c02d6c69d80",
+  "lastOpenFiles": [
+    "巨幼细胞性贫血.md",
+    "吉兰-巴雷综合征.md",
+    "脊髓灰质炎.md",
+    "脊髓空洞症.md",
+    "脊髓半切征.md",
+    "脊髓压迫症.md",
+    "脊髓.md",
+    "急性脊髓炎.md",
+    "多发性硬化.md",
+    "惊厥.md",
+    "抗癫痫药与抗惊厥药.md",
+    "癫痫.md",
+    "舞蹈病.md",
+    "肝豆状核变性.md",
+    "卡比多巴.md",
+    "抗帕金森病药与抗老年痴呆药.md",
+    "Parkinson 病.md",
+    "不自主运动.md",
+    "脊髓痨.md",
+    "多发性神经病.md",
+    "脊髓粘连性蛛网膜炎.md",
+    "脊髓血管疾病.md",
+    "脊髓亚急性联合变性.md",
+    "attachments/图2-17_脊髓横断面传导束排列.png",
+    "attachments/ed64bc166be894660c8992208533ed92_MD5.jpg",
+    "阿立哌唑.md",
+    "奥氮平.md",
+    "丙磺舒.md",
+    "attachments/Figure8.13_骨骼变形影像.jpg",
+    "attachments/Figure8.12_小儿铅中毒影像.jpg",
+    "attachments/Figure8.11_骨质坏死影像.jpg",
+    "attachments/Figure8.10_骨膜增生3_Codman三角影像.jpg",
+    "attachments/Figure8.9_骨膜增生2影像.jpg",
+    "attachments/Figure8.8_骨膜增生1影像.jpg",
+    "attachments/Figure8.7_骨质增生硬化影像.jpg",
+    "base-all.base",
+    "attachments/Figure8.6_骨质破坏_骨肉瘤影像.jpg",
+    "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
+    "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
+    "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
+    "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf.crdownload",
+    "attachments/腹腔防粘连材料xmind",
+    "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf",
+    "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf.crdownload",
+    "attachments/腹腔防粘连材料/A Bioinspired Defect-Tolerant Hydrogel.pdf",
+    "attachments/ffa9d894608892d9a9c7ba7e9e1a5236_MD5.apng",
+    "Untitled.canvas",
+    "未命名.canvas"
+  ]
+}

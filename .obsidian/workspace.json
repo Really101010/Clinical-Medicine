@@ -8,13 +8,411 @@
         "type": "tabs",
         "children": [
           {
-            "id": "63246c02d6c69d80",
+            "id": "859f25a16f5b44c6",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "脊髓亚急性联合变性.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "脊髓亚急性联合变性"
+            }
+          },
+          {
+            "id": "52263230a60048b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓血管疾病.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓血管疾病"
+            }
+          },
+          {
+            "id": "bff036f671a543cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓粘连性蛛网膜炎.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓粘连性蛛网膜炎"
+            }
+          },
+          {
+            "id": "c732b24794284f98",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "多发性神经病.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "多发性神经病"
+            }
+          },
+          {
+            "id": "7c9a326504a447a3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓痨.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓痨"
+            }
+          },
+          {
+            "id": "1a50bb9e7c824ea0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "不自主运动.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "不自主运动"
+            }
+          },
+          {
+            "id": "0bc74d9703ef4ab5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Parkinson 病.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Parkinson 病"
+            }
+          },
+          {
+            "id": "8598d866510d43d9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "抗帕金森病药与抗老年痴呆药.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "抗帕金森病药与抗老年痴呆药"
+            }
+          },
+          {
+            "id": "5fa8062bac50483a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "卡比多巴.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "卡比多巴"
+            }
+          },
+          {
+            "id": "acf10bf57e154b0c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "肝豆状核变性.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "肝豆状核变性"
+            }
+          },
+          {
+            "id": "4474385c87c941bd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "舞蹈病.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "舞蹈病"
+            }
+          },
+          {
+            "id": "29e3e90c26ae4a1a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "癫痫.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "癫痫"
+            }
+          },
+          {
+            "id": "c9bdd79d39374d5c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "抗癫痫药与抗惊厥药.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "抗癫痫药与抗惊厥药"
+            }
+          },
+          {
+            "id": "94bf4077e9044841",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "惊厥.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "惊厥"
+            }
+          },
+          {
+            "id": "d0df0c60919c418c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "多发性硬化.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "多发性硬化"
+            }
+          },
+          {
+            "id": "df86c854cd3441e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "急性脊髓炎.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "急性脊髓炎"
+            }
+          },
+          {
+            "id": "e24123be7eed443f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓"
+            }
+          },
+          {
+            "id": "e6f4d6058aff4caf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓压迫症.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓压迫症"
+            }
+          },
+          {
+            "id": "2aa5f75dae8f4fa5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓半切征.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓半切征"
+            }
+          },
+          {
+            "id": "433094b3e9dd4886",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓空洞症.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓空洞症"
+            }
+          },
+          {
+            "id": "4ab12319e4a04db2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脊髓灰质炎.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脊髓灰质炎"
+            }
+          },
+          {
+            "id": "2520245aaa1d4756",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "吉兰-巴雷综合征.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "吉兰-巴雷综合征"
+            }
+          },
+          {
+            "id": "797a391a5a7a460f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "巨幼细胞性贫血.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "巨幼细胞性贫血"
+            }
+          },
+          {
+            "id": "b0ab19d844a643a0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "视神经.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "视神经"
             }
           }
         ]
@@ -96,6 +494,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "视神经.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -257,34 +656,37 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "63246c02d6c69d80",
+  "active": "859f25a16f5b44c6",
   "lastOpenFiles": [
+    "脊髓亚急性联合变性.md",
+    "脊髓血管疾病.md",
+    "脊髓粘连性蛛网膜炎.md",
+    "多发性神经病.md",
+    "脊髓痨.md",
+    "不自主运动.md",
+    "Parkinson 病.md",
+    "抗帕金森病药与抗老年痴呆药.md",
+    "卡比多巴.md",
+    "肝豆状核变性.md",
+    "舞蹈病.md",
+    "癫痫.md",
+    "抗癫痫药与抗惊厥药.md",
+    "惊厥.md",
+    "多发性硬化.md",
+    "急性脊髓炎.md",
+    "脊髓.md",
+    "脊髓压迫症.md",
+    "脊髓半切征.md",
+    "脊髓空洞症.md",
+    "脊髓灰质炎.md",
+    "吉兰-巴雷综合征.md",
+    "巨幼细胞性贫血.md",
+    "视神经.md",
+    "attachments/图2-17_脊髓横断面传导束排列.png",
+    "attachments/ed64bc166be894660c8992208533ed92_MD5.jpg",
     "阿立哌唑.md",
     "奥氮平.md",
     "丙磺舒.md",
-    "甲苯磺丁脲.md",
-    "茶碱.md",
-    "帕利哌酮.md",
-    "美金刚.md",
-    "阿托品.md",
-    "喹硫平.md",
-    "舒必利.md",
-    "扑米酮.md",
-    "乙琥胺.md",
-    "甘露醇.md",
-    "司来吉兰.md",
-    "丙戊酸钠.md",
-    "呋塞米.md",
-    "雷尼替丁.md",
-    "拉莫三嗪.md",
-    "硝苯地平.md",
-    "左旋多巴.md",
-    "螺内酯.md",
-    "地高辛.md",
-    "阿米卡星.md",
-    "庆大霉素.md",
-    "孤独谱系障碍.md",
-    "抽动障碍.md",
     "attachments/Figure8.13_骨骼变形影像.jpg",
     "attachments/Figure8.12_小儿铅中毒影像.jpg",
     "attachments/Figure8.11_骨质坏死影像.jpg",
@@ -294,9 +696,7 @@
     "attachments/Figure8.7_骨质增生硬化影像.jpg",
     "base-all.base",
     "attachments/Figure8.6_骨质破坏_骨肉瘤影像.jpg",
-    "attachments/Figure8.5_骨质破坏影像.jpg",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
-    "attachments/脑干腹面_上丘与外侧膝状体.jpg",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf.crdownload",
