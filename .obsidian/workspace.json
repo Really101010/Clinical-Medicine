@@ -4,45 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "364f808eb29f34f4",
+        "id": "da49dfb38ced319a",
         "type": "tabs",
         "children": [
           {
-            "id": "8a14912c59fc3d18",
+            "id": "63246c02d6c69d80",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "脑梗死.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "脑梗死"
-            }
-          },
-          {
-            "id": "70466241e17e4224",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "肌骨系统影像.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "肌骨系统影像"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -61,7 +36,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byModifiedTime",
+                "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -76,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "环形红斑",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -100,8 +75,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -122,7 +96,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "肌骨系统影像.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -284,9 +257,16 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "70466241e17e4224",
+  "active": "63246c02d6c69d80",
   "lastOpenFiles": [
+    "attachments/Figure8.10_骨膜增生3_Codman三角影像.jpg",
+    "attachments/Figure8.9_骨膜增生2影像.jpg",
+    "attachments/Figure8.8_骨膜增生1影像.jpg",
     "肌骨系统影像.md",
+    "attachments/Figure8.7_骨质增生硬化影像.jpg",
+    "base-all.base",
+    "脑梗死.md",
+    "attachments/Figure8.6_骨质破坏_骨肉瘤影像.jpg",
     "attachments/Figure8.5_骨质破坏影像.jpg",
     "系统性红斑狼疮.md",
     "关节疼痛.md",
@@ -311,18 +291,12 @@
     "Benedikt综合征.md",
     "Claude综合征.md",
     "运动神经元病.md",
-    "血管性痴呆.md",
-    "认知障碍.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "attachments/脑干腹面_上丘与外侧膝状体.jpg",
     "attachments/Horner综合征_促泌汗纤维走行.jpg",
     "attachments/Horner综合征_交感神经通路.jpg",
     "attachments/颈静脉孔区解剖手绘.jpg",
     "attachments/桥小脑角区解剖.jpg",
-    "attachments/01f8d79dc4776e1758df586af16032cd_MD5.jpg",
-    "attachments/Pasted image 20261221101231.png",
-    "attachments/72669be4a8add0a102ac79a256a52f57_MD5.jpg",
-    "attachments/Pasted image 20261215212307.png",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf.crdownload",
@@ -331,7 +305,6 @@
     "attachments/腹腔防粘连材料/Bioinspired Janus Mesh with Mechanical Support and Side-specific Biofunctions for Hernia Repair.pdf.crdownload",
     "attachments/腹腔防粘连材料/A Bioinspired Defect-Tolerant Hydrogel.pdf",
     "attachments/ffa9d894608892d9a9c7ba7e9e1a5236_MD5.apng",
-    "attachments/d22eeb711a5400fc1ea4312929bda19a_MD5.apng",
     "Untitled.canvas",
     "未命名.canvas"
   ]
