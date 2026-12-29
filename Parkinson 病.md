@@ -24,6 +24,6 @@ PD病程在10年以上，患者多死于继发感染或摔伤。
 <mark style="background-color: #1A4F10; color: white">最常见首发症状为静止性震颤</mark>，<mark style="background-color: #1A4F10; color: white">必备诊断为运动迟缓</mark>；静止性震颤与<mark style="background-color: #3F4B5E; color: white">丘脑外侧腹核</mark>相关。
 复方[左旋多巴](左旋多巴.md)（<mark style="background-color: #705A16; color: white">多巴丝肼</mark>、<mark style="background-color: #705A16; color: white">卡左双多巴</mark>）是治疗 PD 最基本、最有效的药物，对强直、少动、震颤均有良好疗效；单剂疗效缩短或出现症状波动时可增加复方左旋多巴剂量或给药次数，老年患者优先调整复方左旋多巴。
 #### 鉴别 #comparison
-与[小舞蹈病](舞蹈病.md)鉴别：后者可见<mark style="background-color: #705A16; color: white">挤奶妇手势（盈亏征）</mark>，即检查者握住患者手时第二、三指紧握程度不恒定、时紧时松；PD 以静止性搓丸样[震颤](震颤.md)与齿轮样肌强直为特征。
+与[小舞蹈病](小舞蹈病.md)鉴别：后者可见<mark style="background-color: #705A16; color: white">挤奶妇手势（盈亏征）</mark>，即检查者握住患者手时第二、三指紧握程度不恒定、时紧时松；PD 以静止性搓丸样[震颤](震颤.md)与齿轮样肌强直为特征。
 血管性帕金森综合征多由多发脑梗引起，常见<mark style="background-color: #1A4F10; color: white">病理征阳性</mark>，与[锥体外系](锥体外系.md)受累为主的 PD 不同；头颅 MRI 常见<mark style="background-color: #3F4B5E; color: white">老年人三联征：脑萎缩、腔隙性</mark>[脑梗死](脑梗死.md)<mark style="background-color: #3F4B5E; color: white">、脑白质脱髓鞘</mark>，不能仅凭腔隙灶诊断为血管性帕金森综合征。
 药源性帕金森综合征由抗精神病药阻断 D₂ 受体所致，详见[锥体外系不良反应](锥体外系不良反应.md)。
