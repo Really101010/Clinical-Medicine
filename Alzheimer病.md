@@ -23,6 +23,7 @@ tags:
 		豆状核神经细胞变性坏死
 **临床病理联系**
 	以<mark style="background-color: #1A4F10; color: white">进行性痴呆</mark>为主要临床表现。多在50岁以后起病，本病多为散发，但至少5%~10%为家族性。
+	<mark style="background-color: #1A4F10; color: white">早期以近记忆力减退</mark>最突出，随后渐出现定向力障碍、语言障碍及运动障碍。
 	临床表现为<mark style="background-color: #1A4F10; color: white">进行性精神状态衰变</mark>，包括记忆、智力、定向、判断力、情感障碍和行为失常等认知功能障碍的表现，后期患者可陷人木僵状态。
 	患者通常在发病后5~10年内死于<mark style="background-color: #1A4F10; color: white">继发感染和全身衰竭</mark>。
 #### 鉴别 #comparison
