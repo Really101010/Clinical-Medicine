@@ -69,7 +69,7 @@ todo: "0"
 > NSAIDS和感冒药在用于退烧时注意不要联合使用；用中药的时候也要特别注意
 ###### 药理作用与临床应用
 <span style="font-size: 16px; color: #FF0000">解热镇痛</span><span style="font-size: 16px; color: #FF0000">缓和持久，抗炎弱</span>
-<mark style="background-color: #1A4F10; color: white">无抗风湿、抗血栓作用</mark><mark style="background-color: #1A4F10; color: white">；</mark>
+<mark style="background-color: #1A4F10; color: white">无抗风湿、抗血栓作用</mark>；
 感冒发烧、头痛、神经痛、肌肉痛等；
 <mark style="background-color: #3F4B5E; color: white">无明显胃肠刺激作用，也不会引起凝血障碍</mark>，故对<mark style="background-color: #1A4F10; color: white">无法使用阿司匹林的头痛发热患者</mark>，适用本药。
 ###### 不良反应
