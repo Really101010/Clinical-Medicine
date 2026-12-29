@@ -261,7 +261,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 610.6111450195312
+    "width": 610.6111450195312,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
