@@ -8,57 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "859f25a16f5b44c6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "脊髓亚急性联合变性.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "脊髓亚急性联合变性"
-            }
-          },
-          {
-            "id": "52263230a60048b3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "脊髓血管疾病.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "脊髓血管疾病"
-            }
-          },
-          {
-            "id": "bff036f671a543cb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "脊髓粘连性蛛网膜炎.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "脊髓粘连性蛛网膜炎"
-            }
-          },
-          {
             "id": "c732b24794284f98",
             "type": "leaf",
             "state": {
@@ -656,11 +605,11 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "859f25a16f5b44c6",
+  "active": "c732b24794284f98",
   "lastOpenFiles": [
-    "脊髓亚急性联合变性.md",
-    "脊髓血管疾病.md",
     "脊髓粘连性蛛网膜炎.md",
+    "脊髓血管疾病.md",
+    "脊髓亚急性联合变性.md",
     "多发性神经病.md",
     "脊髓痨.md",
     "不自主运动.md",
@@ -686,7 +635,6 @@
     "attachments/ed64bc166be894660c8992208533ed92_MD5.jpg",
     "阿立哌唑.md",
     "奥氮平.md",
-    "丙磺舒.md",
     "attachments/Figure8.13_骨骼变形影像.jpg",
     "attachments/Figure8.12_小儿铅中毒影像.jpg",
     "attachments/Figure8.11_骨质坏死影像.jpg",
