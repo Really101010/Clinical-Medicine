@@ -165,7 +165,7 @@ T1呈低信号，T2呈高信号。
 T1WI和T2WI呈<span style="font-weight: bold; text-decoration: underline;">等或稍低信号</span>，<mark style="background-color: #3F4B5E; color: white">不易发现</mark>；
 ###### ②亚急性：⭐️
 细胞内<mark style="background-color: #1A4F10; color: white">高铁血红蛋白</mark>形成
-高铁血红蛋白含 Fe³⁺，是<span style="font-size: 16px; color: #D5E0A0">强顺磁性</span>物质，<span style="font-weight: bold; text-decoration: underline;">能显著缩短 T1</span>。
+高铁血红蛋白含 Fe<sup>3+</sup>，是<span style="font-size: 16px; color: #D5E0A0">强顺磁性</span>物质，<span style="font-weight: bold; text-decoration: underline;">能显著缩短 T1</span>。
 它<mark style="background-color: #1A4F10; color: white">首先从血肿周边形成</mark>，逐渐向中心扩展。
 - 早期：血肿T1WI信号由周围向中心逐渐增<mark style="background-color: #8B0000; color: white">高</mark>；T2WI呈<mark style="background-color: #3F4B5E; color: white">低</mark>信号（因为<mark style="background-color: #3F4B5E; color: white">高铁血红蛋白还在红细胞内</mark>，细胞内顺磁物质造成磁场不均匀，T2 缩短）
 - 晚期：T1WI和T2WI<span style="font-weight: bold; text-decoration: underline;">均呈</span><mark style="background-color: #8B0000; color: white">高</mark>信号，周围开始出现含铁血黄素环（红细胞破裂后，<mark style="background-color: #8B0000; color: white">高铁血红蛋白从细胞内释放到细胞外</mark>，区室化磁化率差异减弱，<mark style="background-color: #8B0000; color: white">同时局部水肿/自由水增加</mark>，使 T2 延长）。
