@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "556f2b318995ea5d",
+        "id": "b82553dff4706412",
         "type": "tabs",
         "children": [
           {
-            "id": "4aaa163ad6e10d9f",
+            "id": "949a6aa2530d9f30",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "神经系统疾病.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "神经系统疾病"
             }
           }
         ]
@@ -259,8 +266,13 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "4aaa163ad6e10d9f",
+  "active": "949a6aa2530d9f30",
   "lastOpenFiles": [
+    "眼睑神经支配.md",
+    "眼睑与角膜神经支配.md",
+    "眼睑闭合.md",
+    "神经系统疾病.md",
+    "狂犬病.md",
     "脊髓压迫症.md",
     "急性脊髓炎.md",
     "吉兰-巴雷综合征.md",
@@ -282,11 +294,6 @@
     "舞蹈病.md",
     "肝豆状核变性.md",
     "卡比多巴.md",
-    "抗帕金森病药与抗老年痴呆药.md",
-    "Parkinson 病.md",
-    "脊髓痨.md",
-    "多发性神经病.md",
-    "脊髓粘连性蛛网膜炎.md",
     "attachments/图2-17_脊髓横断面传导束排列.png",
     "attachments/ed64bc166be894660c8992208533ed92_MD5.jpg",
     "attachments/Figure8.13_骨骼变形影像.jpg",
