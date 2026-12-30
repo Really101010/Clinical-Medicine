@@ -42,13 +42,13 @@ todo: "0"
 ![解热镇痛药与镇痛药作用的比较-1|370](attachments/65a2491fe672435d3a9540fe10f33f37_MD5.png)
 > 急性锐痛vs慢性钝痛
 
-[阿司匹林](阿司匹林.md)解热 vs [氯丙嗪](氯丙嗪.md)解热：①机制不同——氯丙嗪<mark style="background-color: #1A4F10; color: white">抑制下丘脑体温调节中枢</mark>，使其调节功能减弱、随外界温度变化而调节体温；阿司匹林抑制环氧酶、减少前列腺素合成，使散热增加而解热。②作用特点不同——氯丙嗪在<mark style="background-color: #1A4F10; color: white">物理降温的配合</mark>下，既降低发热体温也可降低正常体温，炎热天气可使体温升高；阿司匹林<mark style="background-color: #1A4F10; color: white">只能使发热体温恢复至正常</mark>，对正常体温无影响。③临床应用——氯丙嗪用于低温麻醉、人工冬眠；阿司匹林用于感冒发热。
+[阿司匹林](阿司匹林.md)解热 vs [氯丙嗪](氯丙嗪.md)解热：①机制不同——[氯丙嗪](氯丙嗪.md)<mark style="background-color: #1A4F10; color: white">抑制下丘脑体温调节中枢</mark>，使其调节功能减弱、随外界温度变化而调节体温；[阿司匹林](阿司匹林.md)抑制环氧酶、减少前列腺素合成，使散热增加而解热。②作用特点不同——[氯丙嗪](氯丙嗪.md)在<mark style="background-color: #1A4F10; color: white">物理降温的配合</mark>下，既降低发热体温也可降低正常体温，炎热天气可使体温升高；[阿司匹林](阿司匹林.md)<mark style="background-color: #1A4F10; color: white">只能使发热体温恢复至正常</mark>，对正常体温无影响。③临床应用——[氯丙嗪](氯丙嗪.md)用于低温麻醉、人工冬眠；[阿司匹林](阿司匹林.md)用于感冒发热。
 ![阿司匹林与氯丙嗪解热作用比较](attachments/23942c9233675680baa6a06b733b1364_MD5.jpg)
 
-[阿司匹林](阿司匹林.md)镇痛 vs [吗啡](吗啡.md)镇痛：①机理不同——吗啡作用于<mark style="background-color: #3F4B5E; color: white">脊髓胶质区、丘脑内侧核团、脑室与导水管周围灰质</mark>的阿片受体（κ、μ、δ），激动受体后阻止P物质、谷氨酸等递质释放；阿司匹林主要在外周抑制环氧化酶、抑制PG合成，使局部痛觉感受器对缓激肽等致痛物质的敏感性降低，部分通过中枢发挥作用，本身也有一定致痛作用。②特点/镇痛强度与性质不同——吗啡强大，对各种疼痛均有效，对持续性慢性钝痛效力大于间断性锐痛，可消除焦虑、紧张、恐惧情绪，提高对疼痛的耐受力，具欣快感、成瘾性强；阿司匹林仅中等程度镇痛，对严重创伤性剧痛、尖锐一过性疼痛与内脏平滑肌绞痛无效，对慢性钝痛良好，对炎症和组织损伤引起的疼痛尤其有效。③临床应用——吗啡主要用于急性锐痛与癌性疼痛，因成瘾性不用于慢性疼痛；阿司匹林主要用于慢性钝痛，不产生欣快感与成瘾性，与阿片样物质联用可抑制术后疼痛并减少阿片样物质用量。
+[阿司匹林](阿司匹林.md)镇痛 vs [吗啡](吗啡.md)镇痛：①机理不同——[吗啡](吗啡.md)作用于<mark style="background-color: #3F4B5E; color: white">脊髓胶质区、丘脑内侧核团、脑室与导水管周围灰质</mark>的阿片受体（κ、μ、δ），激动受体后阻止P物质、谷氨酸等递质释放；[阿司匹林](阿司匹林.md)主要在外周抑制环氧化酶、抑制PG合成，使局部痛觉感受器对缓激肽等致痛物质的敏感性降低，部分通过中枢发挥作用，本身也有一定致痛作用。②特点/镇痛强度与性质不同——[吗啡](吗啡.md)强大，对各种疼痛均有效，对持续性慢性钝痛效力大于间断性锐痛，可消除焦虑、紧张、恐惧情绪，提高对疼痛的耐受力，具欣快感、成瘾性强；[阿司匹林](阿司匹林.md)仅中等程度镇痛，对严重创伤性剧痛、尖锐一过性疼痛与内脏平滑肌绞痛无效，对慢性钝痛良好，对炎症和组织损伤引起的疼痛尤其有效。③临床应用——[吗啡](吗啡.md)主要用于急性锐痛与癌性疼痛，因成瘾性不用于慢性疼痛；[阿司匹林](阿司匹林.md)主要用于慢性钝痛，不产生欣快感与成瘾性，与阿片样物质联用可抑制术后疼痛并减少阿片样物质用量。
 ![阿司匹林与吗啡镇痛作用比较](attachments/9f3d8b889c3699249476450f63254c96_MD5.jpg)
 
-抗炎：阿司匹林 vs 糖皮质激素。
+抗炎：[阿司匹林](阿司匹林.md) vs 糖皮质激素。
 ![阿司匹林与糖皮质激素抗炎作用比较](attachments/7c45f6b569010487d5de769b1860aef0_MD5.jpg)
 ![阿司匹林与糖皮质激素抗炎作用比较-2](attachments/2c21843046b9026688c7746b17cd1737_MD5.jpg)
 ###### 3.抗炎抗风湿- Anti-inflammatory and Antirheumatic effect
@@ -62,7 +62,7 @@ todo: "0"
 1. 水杨酸类Salicylic acid
 ##### [阿司匹林](阿司匹林.md)
 
-三． 苯胺类——对乙酰氨基酚（acetaminophen）/扑热息痛（paracetamol）
+三． 苯胺类——[对乙酰氨基酚](对乙酰氨基酚.md)（acetaminophen）/[扑热息痛](扑热息痛.md)（paracetamol）
 ###### 体内过程
 <mark style="background-color: #3F4B5E; color: white">口服易吸收</mark>，肝代谢、多无活性
 极少部分代谢为对肝有毒的羟化物，可由<mark style="background-color: #705A16; color: white">谷胱甘肽</mark>解毒。<mark style="background-color: #3F4B5E; color: white">过量中毒/长期用药时</mark>，体内谷胱甘肽被耗竭，该毒性中间体<span style="font-size: 16px; color: #FF0000">可对肝、肾造成损害</span>，引起肝细胞、肾小管细胞的坏死。
@@ -71,7 +71,7 @@ todo: "0"
 <span style="font-size: 16px; color: #FF0000">解热镇痛</span><span style="font-size: 16px; color: #FF0000">缓和持久，抗炎弱</span>
 <mark style="background-color: #1A4F10; color: white">无抗风湿、抗血栓作用</mark>；
 感冒发烧、头痛、神经痛、肌肉痛等；
-<mark style="background-color: #3F4B5E; color: white">无明显胃肠刺激作用，也不会引起凝血障碍</mark>，故对<mark style="background-color: #1A4F10; color: white">无法使用阿司匹林的头痛发热患者</mark>，适用本药。
+<mark style="background-color: #3F4B5E; color: white">无明显胃肠刺激作用，也不会引起凝血障碍</mark>，故对无法使用[阿司匹林](阿司匹林.md)的头痛发热患者，适用本药。
 ###### 不良反应
 短期使用不良反应较轻，常见恶心[呕吐](呕吐.md)，偶见粒细胞缺乏、[皮疹](皮疹.md)、[贫血](贫血.md)等过敏症状；
 <span style="font-size: 16px; color: #FF0000">过量</span>用药引起<span style="font-size: 16px; color: #FF0000">肝损害</span>；
@@ -91,15 +91,15 @@ todo: "0"
 胃肠道反应；
 中枢神经系统：前额头痛、眩晕、精神失常；
 造血系统：粒细胞减少、血小板减少、再生性贫血；
-过敏反应： “阿司匹林哮喘者”禁用。
+过敏反应： “[阿司匹林](阿司匹林.md)哮喘者”禁用。
 芳基丙酸类——布洛芬（ ibuprofen ） / 芬必得
 药理作用与临床应用：明显的抗炎、解热、镇痛、抗风湿作用 （<span style="font-size: 16px; color: #FF0000">抗炎作用突出</span>）
 <mark style="background-color: #1A4F10; color: white">可进入滑膜腔，主要用于治疗风湿和类风湿性关节炎</mark>，也可用于镇痛。
 ##### 不良反应
 胃肠道反应较轻，病人较易耐受，但长期应用仍可引起胃出血、溃疡；
 偶见视力障碍。<mark style="background-color: #1A4F10; color: white">有十二指肠溃疡史或水杨酸反应者适用</mark>。
-吡唑酮类——保泰松（phenylbutazone）
-抗炎抗风湿作用强、解热镇痛作用较弱；（<mark style="background-color: #1A4F10; color: white">类比“反面的扑热息痛”</mark>）
+吡唑酮类——[保泰松](保泰松.md)（phenylbutazone）
+抗炎抗风湿作用强、解热镇痛作用较弱；（类比“反面的[扑热息痛](扑热息痛.md)”）
 治疗风湿和类风湿性关节炎、强直。
 毒性较大，现已少用。
 烯醇酸类——吡罗昔康
@@ -116,7 +116,7 @@ Nabumetone
 传统的药物大多为非选择性的COX抑制药，<span style="font-size: 16px; color: #FF0000">抑制COX-1后常涉及临床常见的不良反应</span>，如<mark style="background-color: #1A4F10; color: white">胃肠道反应、凝血障碍、肾功能损害</mark>等，<span style="font-size: 16px; color: #FF0000">选择性COX-2抑制药没有或只有一点这些不良反应。</span>
 ##### 尼美舒利
 解热、镇痛、抗炎；常用于类风湿关节炎和骨关节炎
-对COX-2的选择性抑制作用较强，因此相比布洛芬、对乙酰氨基酚，其抗炎作用强，副作用小；胃肠道不良反应少而轻微。儿童发热慎用。
+对COX-2的选择性抑制作用较强，因此相比布洛芬、[对乙酰氨基酚](对乙酰氨基酚.md)，其抗炎作用强，副作用小；胃肠道不良反应少而轻微。儿童发热慎用。
 ##### 塞来昔布
 选择性地抑制COX-2，具有解热、镇痛、抗炎的药理作用；<mark style="background-color: #3F4B5E; color: white">治疗剂量影响PG但不影响TXA₂</mark>；
 用于治疗风湿性、类风湿性关节炎和骨关节炎。

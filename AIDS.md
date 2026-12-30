@@ -30,7 +30,7 @@ p.s. 发现早晚和预后有关
 - 早发现即开始高效抗反转录病毒治疗，并针对机会性感染和肿瘤治疗。
 - <mark style="background-color: #705A16; color: white">HAART</mark>联合用药（鸡尾酒疗法）；CD4 小于200用<mark style="background-color: #1A4F10; color: white">TMP-SMZ（复方新诺明）预防PCP</mark>。
 - <mark style="background-color: #705A16; color: white">三联方案</mark>：<mark style="background-color: #1A4F10; color: white">2 种 NRTI（核苷类反转录酶抑制剂）骨干 + 1 种第三类药物</mark>；第三类首选 <mark style="background-color: #1A4F10; color: white">INSTI（整合酶抑制剂，如多替拉韦）</mark>，也可 NNRTI（非核苷类，如依非韦伦）或 PI（蛋白酶抑制剂，如洛匹那韦/利托那韦）。
-- 骨干：替诺福韦 + 恩曲他滨（或拉米夫定）；或阿巴卡韦 + 拉米夫定。复方单片制剂（比克恩丙诺、多替阿巴拉米）一天一片。
+- 骨干：[替诺福韦](替诺福韦.md) + 恩曲他滨（或拉米夫定）；或阿巴卡韦 + 拉米夫定。复方单片制剂（比克恩丙诺、多替阿巴拉米）一天一片。
 - 药物共 6 类：NRTI、NNRTI、PI、INSTI、膜融合抑制剂（艾博韦泰）、CCR5 抑制剂（马拉维若，国内无）。
 - 疗效：<mark style="background-color: #1A4F10; color: white">HIV RNA 载量降至测不出、CD4 计数回升</mark>。
 - <mark style="background-color: #1A4F10; color: white">终身服药，不可自行停药</mark>，否则易耐药；注意药物相互作用与不良反应。
