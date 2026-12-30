@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Meniere 病.md",
+                "file": "医学影像诊断学Ⅰ教学大纲.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Meniere 病"
+              "title": "医学影像诊断学Ⅰ教学大纲"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "青霉胺",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -82,12 +82,12 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "7d38cd1fdadcd175",
@@ -103,7 +103,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Meniere 病.md",
+                "file": "医学影像诊断学Ⅰ教学大纲.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -165,7 +165,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Meniere 病.md",
+                "file": "医学影像诊断学Ⅰ教学大纲.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -267,6 +267,20 @@
   },
   "active": "bfb0c5e649361a78",
   "lastOpenFiles": [
+    "脑面血管瘤病.md",
+    "神经纤维瘤病.md",
+    "结节性硬化症.md",
+    "腓骨肌萎缩症.md",
+    "Friedreich共济失调.md",
+    "脊髓小脑性共济失调.md",
+    "面肩肱型肌营养不良.md",
+    "先天性肌强直.md",
+    "强直性肌营养不良.md",
+    "周期性瘫痪.md",
+    "面偏侧萎缩症.md",
+    "红斑肢痛症.md",
+    "肝豆状核变性.md",
+    "Meniere 病.md",
     "自知力.md",
     "器质性精神障碍.md",
     "木僵.md",
@@ -292,20 +306,6 @@
     "attachments/Figure8.21_软组织积气影像.jpg",
     "眼睑神经支配.md",
     "眼球运动神经.md",
-    "角膜反射.md",
-    "三叉神经.md",
-    "面神经.md",
-    "对光反射.md",
-    "眼睑与角膜神经支配.md",
-    "眼睑闭合.md",
-    "狂犬病.md",
-    "脊髓压迫症.md",
-    "急性脊髓炎.md",
-    "吉兰-巴雷综合征.md",
-    "视神经.md",
-    "巨幼细胞性贫血.md",
-    "钩体病.md",
-    "脊髓灰质炎.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
