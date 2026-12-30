@@ -19,3 +19,5 @@ aliases:
 
 #### 鉴别 #comparison
 与重症肌无力的靶位、活动后变化、受累肌群、腱反射和自主神经表现对照见[神经肌肉接头疾病](神经肌肉接头疾病.md)。
+#### 治疗
+以<mark style="background-color: #1A4F10; color: white">针对原发肿瘤的治疗</mark>为基础，可配合血浆置换、[糖皮质激素](糖皮质激素.md)及免疫抑制剂；胆碱酯酶抑制剂对肌无力症状无效，<mark style="background-color: #1A4F10; color: white">钙通道阻滞剂可加重症状</mark>。
