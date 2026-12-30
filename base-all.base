@@ -5,7 +5,7 @@ views:
     name: Cards1
     filters:
       and:
-        - todo == "0"
+        - file.tags.contains("试题")
     order:
       - file.name
       - file.ctime
