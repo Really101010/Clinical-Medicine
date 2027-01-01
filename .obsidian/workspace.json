@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "bfb0c5e649361a78",
+            "id": "b95d4b88a696a7b8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "脑出血.md",
+                "file": "医学影像学概论.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "脑出血"
+              "title": "医学影像学概论"
             }
           }
         ]
@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "7d38cd1fdadcd175",
@@ -164,7 +165,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "脑出血.md",
+                "file": "医学影像学概论.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -264,39 +265,39 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "bfb0c5e649361a78",
+  "active": "b95d4b88a696a7b8",
   "lastOpenFiles": [
-    "出血.md",
-    "医学影像诊断学Ⅰ教学大纲.md",
+    "肺静脉高压.md",
+    "肺血减少.md",
+    "肺血增多.md",
+    "胸膜肿块.md",
+    "肺实变.md",
+    "肺内钙化.md",
+    "网状、细线状及条索状影.md",
+    "肺结节与肿块.md",
+    "空洞与空腔.md",
+    "支气管阻塞.md",
+    "软组织内气体.md",
+    "软组织钙化和骨化.md",
+    "软组织肿块.md",
+    "软组织肿胀.md",
+    "关节脱位.md",
+    "关节强直.md",
+    "关节退行性变.md",
+    "关节破坏.md",
+    "关节肿胀.md",
+    "骨骼变形.md",
+    "重金属沉积.md",
+    "骨质坏死.md",
+    "骨与软骨钙化.md",
+    "骨膜增生.md",
+    "骨质增生硬化.md",
+    "骨质破坏.md",
     "attachments/Figure8.34_慢性化脓性骨髓炎影像.jpg",
     "attachments/Figure8.33_急性化脓性骨髓炎影像.jpg",
-    "脑面血管瘤病.md",
-    "神经纤维瘤病.md",
-    "结节性硬化症.md",
-    "腓骨肌萎缩症.md",
-    "Friedreich共济失调.md",
-    "脊髓小脑性共济失调.md",
-    "面肩肱型肌营养不良.md",
-    "先天性肌强直.md",
-    "强直性肌营养不良.md",
-    "周期性瘫痪.md",
-    "面偏侧萎缩症.md",
-    "红斑肢痛症.md",
-    "肝豆状核变性.md",
-    "Meniere 病.md",
-    "自知力.md",
-    "器质性精神障碍.md",
-    "木僵.md",
-    "朦胧状态.md",
-    "思维形式障碍.md",
     "sedIPxMMH",
     "sedtLPfBr",
     "base-all.base",
-    "脑健康知识讲座期末试题.md",
-    "神经系统疾病.md",
-    "肌骨系统影像.md",
-    "坐骨神经痛.md",
-    "Fisher综合征.md",
     "attachments/Figure8.32_后交叉韧带撕裂影像.jpg",
     "attachments/Figure8.31_外侧半月板撕裂影像.jpg",
     "attachments/Figure8.30_膝关节冠状面解剖.jpg",
