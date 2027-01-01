@@ -30,4 +30,4 @@ PD病程在10年以上，患者多死于继发感染或摔伤。
 #### 鉴别 #comparison
 与[小舞蹈病](小舞蹈病.md)鉴别：后者可见<mark style="background-color: #705A16; color: white">挤奶妇手势（盈亏征）</mark>，即检查者握住患者手时第二、三指紧握程度不恒定、时紧时松；PD 以静止性搓丸样[震颤](震颤.md)与齿轮样肌强直为特征。
 血管性帕金森综合征多由多发脑梗引起，常见<mark style="background-color: #1A4F10; color: white">病理征阳性</mark>，与[锥体外系](锥体外系.md)受累为主的 PD 不同；头颅 MRI 常见<mark style="background-color: #3F4B5E; color: white">老年人三联征：脑萎缩、腔隙性</mark>[脑梗死](脑梗死.md)<mark style="background-color: #3F4B5E; color: white">、脑白质脱髓鞘</mark>，不能仅凭腔隙灶诊断为血管性帕金森综合征。
-药源性帕金森综合征由抗精神病药阻断 D₂ 受体所致
+药源性帕金森综合征由抗精神病药阻断 D₂ 受体所致，详见[锥体外系不良反应](锥体外系不良反应.md)。
