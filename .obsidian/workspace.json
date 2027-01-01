@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "医学影像诊断学Ⅰ教学大纲.md",
+                "file": "脑出血.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "医学影像诊断学Ⅰ教学大纲"
+              "title": "脑出血"
             }
           }
         ]
@@ -43,7 +43,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTimeReverse",
+                "sortOrder": "byCreatedTime",
                 "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -164,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "医学影像诊断学Ⅰ教学大纲.md",
+                "file": "脑出血.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -264,8 +264,10 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "7243504edeb95e8c",
+  "active": "bfb0c5e649361a78",
   "lastOpenFiles": [
+    "出血.md",
+    "医学影像诊断学Ⅰ教学大纲.md",
     "attachments/Figure8.34_慢性化脓性骨髓炎影像.jpg",
     "attachments/Figure8.33_急性化脓性骨髓炎影像.jpg",
     "脑面血管瘤病.md",
@@ -303,8 +305,6 @@
     "attachments/Figure8.25_青枝骨折影像.jpg",
     "attachments/Figure8.24_Torus骨折影像.jpg",
     "attachments/Figure8.23_Smith骨折影像.jpg",
-    "attachments/Figure8.22_Colles骨折影像.jpg",
-    "眼睑神经支配.md",
     "attachments/腹腔防粘连材料/Adv Healthcare Materials - 2024 - Zhao - Injec.pdf",
     "file:G:/大学/学习/专业课程/学中/感染/传染病学学习指导与习题集-第3版-全书签.pdf",
     "attachments/腹腔防粘连材料/过氧化氢诱导RAW氧化应激.pdf",
