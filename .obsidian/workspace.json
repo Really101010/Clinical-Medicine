@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "医学影像学概论.md",
+                "file": "医学影像诊断学Ⅰ教学大纲.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "医学影像学概论"
+              "title": "医学影像诊断学Ⅰ教学大纲"
             }
           }
         ]
@@ -165,7 +165,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "医学影像学概论.md",
+                "file": "医学影像诊断学Ⅰ教学大纲.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -238,8 +238,7 @@
               "title": "Calendar"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
@@ -267,6 +266,11 @@
   },
   "active": "b95d4b88a696a7b8",
   "lastOpenFiles": [
+    "肝海绵状血管瘤.md",
+    "肝胆胰脾影像.md",
+    "肝血色病.md",
+    "医学影像诊断学Ⅰ教学大纲.md",
+    "医学影像学概论.md",
     "膝关节半月板撕裂.md",
     "骨转移瘤.md",
     "骨纤维异常增殖症.md",
@@ -288,11 +292,6 @@
     "流产.md",
     "羊水过少.md",
     "卵巢囊性畸胎瘤.md",
-    "卵巢肿瘤.md",
-    "副神经节瘤.md",
-    "肾上腺皮质增生.md",
-    "泌尿系结核.md",
-    "肾血管平滑肌脂肪瘤.md",
     "attachments/Figure8.34_慢性化脓性骨髓炎影像.jpg",
     "attachments/Figure8.33_急性化脓性骨髓炎影像.jpg",
     "sedIPxMMH",
