@@ -12,3 +12,18 @@ X线束断层扫描→探测器接收残余X线并转变为电信号→模/数�
 CT的基准物质：空气-1000、水0、骨密质1000
 <mark style="background-color: #1A4F10; color: white">新鲜的血液</mark>为<mark style="background-color: #8B0000; color: white">高</mark>密度
 
+#### 二、窗技术
+<mark style="background-color: #705A16; color: white">窗宽</mark>（window width）是显示 CT 值的范围；<mark style="background-color: #705A16; color: white">窗位</mark>（window level）是显示灰阶的中心，相当于所选窗宽范围内 CT 值的中间值。窗位升高，画面偏黑；窗位降低，画面偏白。
+- <mark style="background-color: #1A4F10; color: white">窗宽增大</mark>：看到的层次增多，但对比度下降，细节不明显；<mark style="background-color: #1A4F10; color: white">窗宽减小</mark>：层次减少，但对比清楚。
+- 记忆：窗位是窗户高低的「中心」，窗户抬高（窗位高）照进来的光少，画面变黑；窗宽是窗户开口大小，开口大看得多但每样都看不太清。
+
+| 观察对象 | 窗宽（HU） | 窗位（HU） |
+| --- | --- | --- |
+| 肺窗（肺内病变） | 1500（常用范围 1000～2000） | -700（常用范围 -500～-700） |
+| 纵隔窗（纵隔、软组织） | 450（常用范围 350～500） | 35（常用范围 20～50） |
+
+#### 三、CT 成像优势
+- <mark style="background-color: #1A4F10; color: white">密度分辨力高</mark>；可应用<mark style="background-color: #1A4F10; color: white">CT 值进行量化分析</mark>；组织结构影像<mark style="background-color: #1A4F10; color: white">无重叠</mark>；可行多种图像后处理。
+- 空间分辨力不如 X 线平片；MRI 的软组织（组织）分辨力更高。
+<span style="font-size: 16px; color: #FFDEDE">X 线空间分辨力高，CT 密度分辨力高，MRI 组织分辨力高</span>
+
