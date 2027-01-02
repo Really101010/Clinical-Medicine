@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "脑出血.md",
+                "file": "去大脑强直.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "脑出血"
+              "title": "去大脑强直"
             }
           }
         ]
@@ -103,7 +103,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "脑出血.md",
+                "file": "去大脑强直.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -268,8 +268,8 @@
   "lastOpenFiles": [
     "去皮质强直.md",
     "去大脑强直.md",
-    "CT.md",
     "脑出血.md",
+    "CT.md",
     "星形细胞瘤.md",
     "防治原则与方法.md",
     "文献管理软件.md",
