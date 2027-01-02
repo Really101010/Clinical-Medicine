@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "去大脑强直.md",
+                "file": "脑出血.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "去大脑强直"
+              "title": "脑出血"
+            }
+          },
+          {
+            "id": "62801cfa9d71bf0f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "脑梗死.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "脑梗死"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -58,7 +76,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "青霉胺",
+                "query": "串珠",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -82,12 +100,12 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "7d38cd1fdadcd175",
@@ -103,7 +121,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "去大脑强直.md",
+                "file": "脑梗死.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -264,11 +282,24 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "53d7326186d549e4",
+  "active": "04b666b21309cdcf",
   "lastOpenFiles": [
-    "去皮质强直.md",
-    "去大脑强直.md",
+    "阻塞性睡眠呼吸暂停低通气综合征.md",
+    "腮腺肿瘤.md",
+    "上颌窦癌.md",
+    "颈动脉体瘤.md",
+    "造釉细胞瘤.md",
+    "中耳胆脂瘤.md",
+    "中耳癌.md",
+    "内翻乳头状瘤.md",
+    "视神经鞘脑膜瘤.md",
+    "视神经胶质瘤.md",
+    "视网膜母细胞瘤.md",
+    "眼眶海绵状血管瘤.md",
+    "颅咽管瘤.md",
     "脑出血.md",
+    "去大脑强直.md",
+    "去皮质强直.md",
     "CT.md",
     "星形细胞瘤.md",
     "防治原则与方法.md",
@@ -279,19 +310,6 @@
     "神经系统定位诊断.md",
     "脾外伤.md",
     "脾梗死.md",
-    "肝胆胰脾影像.md",
-    "脂肪瘤.md",
-    "医学影像学概论.md",
-    "肝海绵状血管瘤.md",
-    "肝血色病.md",
-    "膝关节半月板撕裂.md",
-    "骨转移瘤.md",
-    "骨纤维异常增殖症.md",
-    "骨囊肿.md",
-    "骨巨细胞瘤.md",
-    "骨软骨瘤.md",
-    "脊柱结核.md",
-    "长骨结核.md",
     "attachments/Figure8.34_慢性化脓性骨髓炎影像.jpg",
     "attachments/Figure8.33_急性化脓性骨髓炎影像.jpg",
     "sedIPxMMH",
