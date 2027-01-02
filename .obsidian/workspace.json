@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "8ec93fea0913c1ec",
+        "id": "cf7087b9288937ec",
         "type": "tabs",
         "children": [
           {
-            "id": "b95d4b88a696a7b8",
+            "id": "53d7326186d549e4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "医学影像诊断学Ⅰ教学大纲.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "医学影像诊断学Ⅰ教学大纲"
+              "title": "New tab"
             }
           }
         ]
@@ -103,7 +96,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "医学影像诊断学Ⅰ教学大纲.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -264,11 +256,16 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "b95d4b88a696a7b8",
+  "active": "53d7326186d549e4",
   "lastOpenFiles": [
+    "防治原则与方法.md",
+    "文献管理软件.md",
+    "星形细胞瘤.md",
+    "脑肿瘤.md",
+    "脑转移瘤.md",
+    "医学影像诊断学Ⅰ教学大纲.md",
     "神经系统定位诊断.md",
     "脾外伤.md",
-    "医学影像诊断学Ⅰ教学大纲.md",
     "脾梗死.md",
     "肝胆胰脾影像.md",
     "脂肪瘤.md",
@@ -287,11 +284,6 @@
     "慢性骨脓肿.md",
     "慢性硬化性骨髓炎.md",
     "慢性化脓性骨髓炎.md",
-    "急性化脓性骨髓炎.md",
-    "化脓性骨髓炎.md",
-    "关节结核.md",
-    "肾母细胞瘤.md",
-    "前列腺增生.md",
     "attachments/Figure8.34_慢性化脓性骨髓炎影像.jpg",
     "attachments/Figure8.33_急性化脓性骨髓炎影像.jpg",
     "sedIPxMMH",
