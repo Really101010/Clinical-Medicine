@@ -14,6 +14,7 @@ aliases:
 
 #### 表现
 - 以<mark style="background-color: #1A4F10; color: white">四肢近端肌无力</mark>为主。
+- <mark style="background-color: #1A4F10; color: white">脑神经支配的肌肉少见受累</mark>（眼外肌、面肌等），与重症肌无力常以眼外肌、面肌起病不同。
 - <mark style="background-color: #1A4F10; color: white">短暂活动后症状减轻</mark>。
 - 常伴腱反射减低和自主神经功能障碍。
 
