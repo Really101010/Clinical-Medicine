@@ -1,6 +1,7 @@
 ---
 tags:
   - pathology
+  - Neurology
 aliases:
   - 霍纳综合征
   - 霍纳眼征

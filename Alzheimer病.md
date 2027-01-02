@@ -2,6 +2,7 @@
 tags:
   - diagnosis
   - pathology
+  - Neurology
 ---
 需结合临床才能做出诊断，病理均为非特异性病变
 **病因**
