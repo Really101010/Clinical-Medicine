@@ -147,7 +147,7 @@ i) 脊髓空洞症
 ##### 肿块
 <mark style="background-color: #1A4F10; color: white">多数肿块含水量高</mark>，T1WI呈低信号，T2WI高信号；
 ✅脂肪类肿块，T1WI呈高信号，T2WI高信号；
-含顺磁性物质肿块，如黑色素瘤T1WI高信号，T2WI低信号；
+含顺磁性物质肿块，如黑色素瘤T1WI高信号，T2WI低信号（黑色素具顺磁性，缩短T1、T2弛豫时间：T1缩短呈高信号，T2缩短呈低信号）；
 ✅钙化和骨化性肿块，T1WI呈低信号，T2WI低信号。
 ##### 囊肿
 含液囊肿，T1WI呈低信号，T2WI高信号；
@@ -182,6 +182,7 @@ TlWI呈<mark style="background-color: #3F4B5E; color: white">低</mark>信号（
 代谢物峰的异常改变见于[脑肿瘤](脑肿瘤.md)、[脑梗死](脑梗死.md)、[脑脓肿](脑脓肿.md)等，如星形细胞肿瘤的NAA峰减低，而Cho峰明显增高甚至超过前者。
 #### [DWI](DWI.md)和DTI检查
 DWI异常表现是<mark style="background-color: #8B0000; color: white">高</mark>信号。
+> 速记：DWI——急性脑梗死、脑肿瘤（脓肿脓液高信号，肿瘤坏死低信号）；DTI——脑白质纤维束；PWI——脑缺血（血流灌注）。
 i. 如超急性期脑梗死、脑肿瘤、脑脓肿等；其中，星形细胞瘤的病理级别越高，信号强度也越高；脑脓肿的脓液呈高信号，而肿瘤坏死为<mark style="background-color: #3F4B5E; color: white">低</mark>信号。
 ii. DTI的白质纤维束成像可见白质受压移位，常为占位性病变所致；也可表现破坏中断，多见于脑梗死、脱髓鞘疾病，也可为高级别星形细胞瘤。
 # CNS疾病影像学表现
@@ -214,7 +215,13 @@ ii. DTI的白质纤维束成像可见白质受压移位，常为占位性病变�
 诊断金标准为[DSA](DSA.md)
 ## [[颅内感染]]
 ## [脑肿瘤](脑肿瘤.md)
-> 其中颅咽管瘤和脑膜瘤易<mark style="background-color: #1A4F10; color: white">钙化</mark>
+> 其中[颅咽管瘤](颅咽管瘤.md)和脑膜瘤易<mark style="background-color: #1A4F10; color: white">钙化</mark>
+### 脑内与脑外肿瘤的鉴别
+- 瘤周水肿：脑外肿瘤（听神经瘤、垂体瘤、脑膜瘤、颅咽管瘤）<mark style="background-color: #1A4F10; color: white">一般不出现瘤周水肿</mark>；脑内肿瘤（星形细胞瘤、脑转移瘤）<mark style="background-color: #1A4F10; color: white">常见瘤周水肿</mark>（转移瘤为“小病灶大水肿”）。
+> 速记：外听陌路垂（听神经瘤、脑膜瘤、颅咽管瘤、垂体瘤）；内观星星转（星形细胞瘤、脑转移瘤）。
+
+### 脑外伤补充
+- [硬膜外血肿](硬膜外血肿.md)：血肿局限、周围脑水肿轻，故占位效应相对较轻；骨窗可见局部颅骨骨折。
 ## 脱髓鞘疾病
 最常见：[[多发性硬化]]
 ## 先天畸形
