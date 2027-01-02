@@ -11,10 +11,17 @@
             "id": "53d7326186d549e4",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "脑出血.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "脑出血"
             }
           }
         ]
@@ -96,6 +103,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "脑出血.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -258,9 +266,13 @@
   },
   "active": "53d7326186d549e4",
   "lastOpenFiles": [
+    "去皮质强直.md",
+    "去大脑强直.md",
+    "CT.md",
+    "脑出血.md",
+    "星形细胞瘤.md",
     "防治原则与方法.md",
     "文献管理软件.md",
-    "星形细胞瘤.md",
     "脑肿瘤.md",
     "脑转移瘤.md",
     "医学影像诊断学Ⅰ教学大纲.md",
@@ -280,10 +292,6 @@
     "骨软骨瘤.md",
     "脊柱结核.md",
     "长骨结核.md",
-    "短管骨结核.md",
-    "慢性骨脓肿.md",
-    "慢性硬化性骨髓炎.md",
-    "慢性化脓性骨髓炎.md",
     "attachments/Figure8.34_慢性化脓性骨髓炎影像.jpg",
     "attachments/Figure8.33_急性化脓性骨髓炎影像.jpg",
     "sedIPxMMH",
