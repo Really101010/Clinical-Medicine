@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "脑梗死.md",
+                "file": "视网膜母细胞瘤.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "脑梗死"
+              "title": "视网膜母细胞瘤"
             }
           }
         ],
@@ -76,7 +76,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "串珠",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -105,7 +105,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "7d38cd1fdadcd175",
@@ -121,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "脑梗死.md",
+                "file": "视网膜母细胞瘤.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -282,10 +283,11 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "04b666b21309cdcf",
+  "active": "62801cfa9d71bf0f",
   "lastOpenFiles": [
-    "阻塞性睡眠呼吸暂停低通气综合征.md",
     "腮腺肿瘤.md",
+    "脑梗死.md",
+    "阻塞性睡眠呼吸暂停低通气综合征.md",
     "上颌窦癌.md",
     "颈动脉体瘤.md",
     "造釉细胞瘤.md",
@@ -309,7 +311,6 @@
     "医学影像诊断学Ⅰ教学大纲.md",
     "神经系统定位诊断.md",
     "脾外伤.md",
-    "脾梗死.md",
     "attachments/Figure8.34_慢性化脓性骨髓炎影像.jpg",
     "attachments/Figure8.33_急性化脓性骨髓炎影像.jpg",
     "sedIPxMMH",
