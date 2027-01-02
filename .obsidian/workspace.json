@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "肝胆胰脾影像.md",
+                "file": "医学影像诊断学Ⅰ教学大纲.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,28 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "肝胆胰脾影像"
-            }
-          },
-          {
-            "id": "ace9496983661d53",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "脂肪瘤.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "脂肪瘤"
+              "title": "医学影像诊断学Ⅰ教学大纲"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -121,7 +103,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "脂肪瘤.md",
+                "file": "医学影像诊断学Ⅰ教学大纲.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -282,10 +264,14 @@
       "obsidian-local-images-plus:Local Images Plus  0.16.4\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "ace9496983661d53",
+  "active": "b95d4b88a696a7b8",
   "lastOpenFiles": [
-    "肝胆胰脾影像.md",
+    "神经系统定位诊断.md",
+    "脾外伤.md",
     "医学影像诊断学Ⅰ教学大纲.md",
+    "脾梗死.md",
+    "肝胆胰脾影像.md",
+    "脂肪瘤.md",
     "医学影像学概论.md",
     "肝海绵状血管瘤.md",
     "肝血色病.md",
@@ -306,10 +292,6 @@
     "关节结核.md",
     "肾母细胞瘤.md",
     "前列腺增生.md",
-    "异位妊娠.md",
-    "流产.md",
-    "羊水过少.md",
-    "卵巢囊性畸胎瘤.md",
     "attachments/Figure8.34_慢性化脓性骨髓炎影像.jpg",
     "attachments/Figure8.33_急性化脓性骨髓炎影像.jpg",
     "sedIPxMMH",
